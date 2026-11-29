@@ -578,6 +578,32 @@
           "title_xml": "feat: enforceable run budget for pre-registered campaigns (M19 safeguard)",
           "updated_at": "2026-11-25T23:33:00Z",
           "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/38"
+        },
+        {
+          "closed_at": null,
+          "created_at": "2026-11-28T18:26:21Z",
+          "draft": true,
+          "merged_at": null,
+          "number": 39,
+          "status": "draft",
+          "title": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
+          "title_markdown": "feat: isolate development builds and UI tests from installed application data \\(M19 safeguard\\)",
+          "title_xml": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
+          "updated_at": "2026-11-28T18:26:21Z",
+          "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/39"
+        },
+        {
+          "closed_at": null,
+          "created_at": "2026-11-28T20:01:46Z",
+          "draft": true,
+          "merged_at": null,
+          "number": 40,
+          "status": "draft",
+          "title": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
+          "title_markdown": "feat: runtime guards for development Studio and Cinematic builds \\(M20 safeguard\\)",
+          "title_xml": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
+          "updated_at": "2026-11-28T20:01:46Z",
+          "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/40"
         }
       ],
       "recent_open_issues": [],
@@ -1419,6 +1445,28 @@
   ],
   "schema_version": 1,
   "timeline": [
+    {
+      "kind": "pull_request",
+      "number": 40,
+      "occurred_at": "2026-11-28T20:01:46Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "status": "draft",
+      "title": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
+      "title_markdown": "feat: runtime guards for development Studio and Cinematic builds \\(M20 safeguard\\)",
+      "title_xml": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/40"
+    },
+    {
+      "kind": "pull_request",
+      "number": 39,
+      "occurred_at": "2026-11-28T18:26:21Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "status": "draft",
+      "title": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
+      "title_markdown": "feat: isolate development builds and UI tests from installed application data \\(M19 safeguard\\)",
+      "title_xml": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/39"
+    },
     {
       "kind": "pull_request",
       "number": 38,
