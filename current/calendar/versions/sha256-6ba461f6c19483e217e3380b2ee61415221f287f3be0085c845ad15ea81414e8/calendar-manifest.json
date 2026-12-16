@@ -1,18 +1,18 @@
 {
   "artifact_sha256": {
-    "calendar-accessible.svg": "8e27533cf97df35c01e7231de3134a3b327f84ecf5ffe1d78887b72e89cb911a",
-    "calendar-dark.svg": "d072335ca4e315a2ba7f0f53c850f793a04996fa0f9efdde864bbe71f8045b7d",
-    "calendar-isometric.svg": "3000170ca59945f164a1e860ec041a1c3638f8d88469853d42dc4e2f219324ac",
-    "calendar-light.svg": "2f99141ac20bc0db37461ccfebd5534fb58e6bd6b7d55650ae037aaf575df271",
-    "calendar-normalized.csv": "aab36a391a793c54110c74c641d6c6215e7f1a9c62856b1effdcddca5b7c5108"
+    "calendar-accessible.svg": "1822f2a8535b585113102637018c72312ab384bd7dc6c35ad732ceb3b36b46d4",
+    "calendar-dark.svg": "3bb1007e195ebb3a02fbbcb07d777b2dc6f3ba89b36c159754804bc071def0dd",
+    "calendar-isometric.svg": "bca205aaa2b330ea76439ddd23c098ad58a86b99739cc6a8d3ba6dddc681738c",
+    "calendar-light.svg": "6222a35928be18865fd6d8bd73698ade136c304c5ddaec382da9a1dc2928105f",
+    "calendar-normalized.csv": "d787fcfba6d6fb12f0918322d6a17cec83d0ac002ef04e6d8ceda38b39bef8f1"
   },
   "commit_activity": {
-    "active_days": 34,
+    "active_days": 35,
     "first_active_day": "2026-07-12",
-    "last_active_day": "2026-11-15",
+    "last_active_day": "2026-12-15",
     "maximum_daily_commits": 21,
-    "total_commits": 210,
-    "zero_days": 331
+    "total_commits": 212,
+    "zero_days": 330
   },
   "files": [
     "calendar-light.svg",
@@ -65,8 +65,8 @@
   ],
   "observed_interval": {
     "dated_days": 365,
-    "end": "2026-12-11",
-    "start": "2025-12-12"
+    "end": "2026-12-16",
+    "start": "2025-12-17"
   },
   "quality_caveat": "Aggregate counts do not measure work quality or intensity.",
   "renderer": "living-portfolio-calendar",
@@ -74,7 +74,7 @@
   "source_file": "contributions.csv",
   "source_scope": "selected_public_repo_commits",
   "source_scope_description": "Distinct commits linked to DoArtMonteiro on selected public repositories' default branches; dated by author timestamp in UTC. This is a subset of GitHub activity, not the full profile graph.",
-  "source_sha256": "aab36a391a793c54110c74c641d6c6215e7f1a9c62856b1effdcddca5b7c5108",
-  "source_snapshot_date": "2026-12-11",
+  "source_sha256": "d787fcfba6d6fb12f0918322d6a17cec83d0ac002ef04e6d8ceda38b39bef8f1",
+  "source_snapshot_date": "2026-12-16",
   "source_snapshot_date_basis": "Latest dated row in the validated CSV."
 }

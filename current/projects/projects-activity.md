@@ -22,21 +22,21 @@ Source: GitHub's public REST API. This summary reports repository facts; it does
 
 ## [DoArtMonteiro/callbrief](https://github.com/DoArtMonteiro/callbrief)
 
-- Latest default-branch commit: [3c649793](https://github.com/DoArtMonteiro/callbrief/commit/3c6497937303589124a425c85ac42f347530a267) on 30 Oct 2026.
+- Latest default-branch commit: [93947e15](https://github.com/DoArtMonteiro/callbrief/commit/93947e15c879bea1a0e81135800b1cf9451103c6) on 15 Dec 2026.
 - Latest public release: none recorded.
 - Open issues: 0.
-- Pull requests: 0 draft, 1 open, 7 merged, 0 closed without merge.
+- Pull requests: 0 draft, 0 open, 8 merged, 0 closed without merge.
 - Closed milestones: 0.
-- Latest default-branch workflow: [CI: success](https://github.com/DoArtMonteiro/callbrief/actions/runs/41029184804) on 30 Oct 2026.
+- Latest default-branch workflow: [CI: success](https://github.com/DoArtMonteiro/callbrief/actions/runs/49675400556) on 15 Dec 2026.
 
 ## [DoArtMonteiro/jarvis](https://github.com/DoArtMonteiro/jarvis)
 
-- Latest default-branch commit: [4ff00122](https://github.com/DoArtMonteiro/jarvis/commit/4ff0012223cf9e0af262e58442cfbe6bfc2f4d82) on 30 Oct 2026.
+- Latest default-branch commit: [3d2f5d3b](https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e) on 15 Dec 2026.
 - Latest public release: none recorded.
 - Open issues: 0.
-- Pull requests: 0 draft, 1 open, 13 merged, 0 closed without merge.
+- Pull requests: 0 draft, 0 open, 14 merged, 0 closed without merge.
 - Closed milestones: 0.
-- Latest default-branch workflow: [CI: success](https://github.com/DoArtMonteiro/jarvis/actions/runs/41029122176) on 30 Oct 2026.
+- Latest default-branch workflow: [CI: success](https://github.com/DoArtMonteiro/jarvis/actions/runs/49675389319) on 15 Dec 2026.
 
 ## [DoArtMonteiro/murdoku](https://github.com/DoArtMonteiro/murdoku)
 
@@ -70,17 +70,17 @@ Source: GitHub's public REST API. This summary reports repository facts; it does
 - Latest default-branch commit: [41e96a9c](https://github.com/DoArtMonteiro/wildfire-watch/commit/41e96a9c158ba63fe90078ee862b0f0b0a23c101) on 04 Oct 2026.
 - Latest public release: none recorded.
 - Open issues: 0.
-- Pull requests: 3 draft, 1 open, 4 merged, 0 closed without merge.
+- Pull requests: 3 draft, 2 open, 4 merged, 0 closed without merge.
 - Closed milestones: 0.
 - Latest default-branch workflow: [Deploy to Cloudflare Workers: success](https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/37189907191) on 04 Oct 2026.
 
 ## Recent repository events
 
+- [15 Dec 2026 · DoArtMonteiro/wildfire-watch · pull request #9 · open · docs: describe Wildfire Watch as a completed project](https://github.com/DoArtMonteiro/wildfire-watch/pull/9)
+- [15 Dec 2026 · DoArtMonteiro/callbrief · workflow · CI · success](https://github.com/DoArtMonteiro/callbrief/actions/runs/49675400556)
+- [15 Dec 2026 · DoArtMonteiro/callbrief · pull request #8 · merged · docs: use the current GitHub handle in README links](https://github.com/DoArtMonteiro/callbrief/pull/8)
+- [15 Dec 2026 · DoArtMonteiro/jarvis · workflow · CI · success](https://github.com/DoArtMonteiro/jarvis/actions/runs/49675389319)
+- [15 Dec 2026 · DoArtMonteiro/callbrief · default-branch commit · 93947e15](https://github.com/DoArtMonteiro/callbrief/commit/93947e15c879bea1a0e81135800b1cf9451103c6)
+- [15 Dec 2026 · DoArtMonteiro/jarvis · pull request #14 · merged · docs: use the current GitHub handle in README links](https://github.com/DoArtMonteiro/jarvis/pull/14)
+- [15 Dec 2026 · DoArtMonteiro/jarvis · default-branch commit · 3d2f5d3b](https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e)
 - [28 Nov 2026 · DoArtMonteiro/autonomous-systems-vv-lab · pull request #40 · draft · feat: runtime guards for development Studio and Cinematic builds \(M20 safeguard\)](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/40)
-- [28 Nov 2026 · DoArtMonteiro/autonomous-systems-vv-lab · pull request #39 · draft · feat: isolate development builds and UI tests from installed application data \(M19 safeguard\)](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/39)
-- [25 Nov 2026 · DoArtMonteiro/autonomous-systems-vv-lab · pull request #38 · draft · feat: enforceable run budget for pre\-registered campaigns \(M19 safeguard\)](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/38)
-- [25 Nov 2026 · DoArtMonteiro/autonomous-systems-vv-lab · pull request #15 · closed · M10: resilient navigation implementation \(draft, development seeds only\)](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/15)
-- [24 Nov 2026 · DoArtMonteiro/autonomous-systems-vv-lab · pull request #37 · draft · fix: M19\.1 honest results in Studio \(requirements vs safety rules, run identity, model limits\)](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/37)
-- [18 Nov 2026 · DoArtMonteiro/murdoku · pull request #5 · open · Release Alibi as a dedicated Cloudflare Worker](https://github.com/DoArtMonteiro/murdoku/pull/5)
-- [15 Nov 2026 · DoArtMonteiro/autonomous-systems-vv-lab · workflow · verification · success](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/43697548459)
-- [15 Nov 2026 · DoArtMonteiro/autonomous-systems-vv-lab · pull request #36 · merged · docs: README status for M15\-M18 \(merged, acceptance pending\) and current GitHub handle](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/36)

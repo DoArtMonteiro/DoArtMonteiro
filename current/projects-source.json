@@ -614,17 +614,17 @@
       "closed_milestones": [],
       "default_branch": "main",
       "latest_default_branch_commit": {
-        "committed_at": "2026-10-30T08:50:37Z",
-        "sha": "3c6497937303589124a425c85ac42f347530a267",
-        "url": "https://github.com/DoArtMonteiro/callbrief/commit/3c6497937303589124a425c85ac42f347530a267"
+        "committed_at": "2026-12-15T23:36:21Z",
+        "sha": "93947e15c879bea1a0e81135800b1cf9451103c6",
+        "url": "https://github.com/DoArtMonteiro/callbrief/commit/93947e15c879bea1a0e81135800b1cf9451103c6"
       },
       "latest_default_branch_workflow_run": {
         "conclusion": "success",
-        "created_at": "2026-10-30T08:50:40Z",
-        "head_sha": "3c6497937303589124a425c85ac42f347530a267",
+        "created_at": "2026-12-15T23:36:25Z",
+        "head_sha": "93947e15c879bea1a0e81135800b1cf9451103c6",
         "name": "CI",
         "status": "completed",
-        "url": "https://github.com/DoArtMonteiro/callbrief/actions/runs/41029184804"
+        "url": "https://github.com/DoArtMonteiro/callbrief/actions/runs/49675400556"
       },
       "latest_release": null,
       "open_issue_count": 0,
@@ -721,16 +721,16 @@
           "url": "https://github.com/DoArtMonteiro/callbrief/pull/7"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-15T23:36:22Z",
           "created_at": "2026-11-12T09:31:29Z",
           "draft": false,
-          "merged_at": null,
+          "merged_at": "2026-12-15T23:36:22Z",
           "number": 8,
-          "status": "open",
+          "status": "merged",
           "title": "docs: use the current GitHub handle in README links",
           "title_markdown": "docs: use the current GitHub handle in README links",
           "title_xml": "docs: use the current GitHub handle in README links",
-          "updated_at": "2026-11-12T09:31:29Z",
+          "updated_at": "2026-12-15T23:36:22Z",
           "url": "https://github.com/DoArtMonteiro/callbrief/pull/8"
         }
       ],
@@ -742,17 +742,17 @@
       "closed_milestones": [],
       "default_branch": "main",
       "latest_default_branch_commit": {
-        "committed_at": "2026-10-30T08:50:04Z",
-        "sha": "4ff0012223cf9e0af262e58442cfbe6bfc2f4d82",
-        "url": "https://github.com/DoArtMonteiro/jarvis/commit/4ff0012223cf9e0af262e58442cfbe6bfc2f4d82"
+        "committed_at": "2026-12-15T23:36:17Z",
+        "sha": "3d2f5d3b6f25f06779a0805969020082fdd1e09e",
+        "url": "https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e"
       },
       "latest_default_branch_workflow_run": {
         "conclusion": "success",
-        "created_at": "2026-10-30T08:50:07Z",
-        "head_sha": "4ff0012223cf9e0af262e58442cfbe6bfc2f4d82",
+        "created_at": "2026-12-15T23:36:21Z",
+        "head_sha": "3d2f5d3b6f25f06779a0805969020082fdd1e09e",
         "name": "CI",
         "status": "completed",
-        "url": "https://github.com/DoArtMonteiro/jarvis/actions/runs/41029122176"
+        "url": "https://github.com/DoArtMonteiro/jarvis/actions/runs/49675389319"
       },
       "latest_release": null,
       "open_issue_count": 0,
@@ -927,16 +927,16 @@
           "url": "https://github.com/DoArtMonteiro/jarvis/pull/13"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-15T23:36:18Z",
           "created_at": "2026-11-12T09:31:24Z",
           "draft": false,
-          "merged_at": null,
+          "merged_at": "2026-12-15T23:36:18Z",
           "number": 14,
-          "status": "open",
+          "status": "merged",
           "title": "docs: use the current GitHub handle in README links",
           "title_markdown": "docs: use the current GitHub handle in README links",
           "title_xml": "docs: use the current GitHub handle in README links",
-          "updated_at": "2026-11-12T09:31:24Z",
+          "updated_at": "2026-12-15T23:36:18Z",
           "url": "https://github.com/DoArtMonteiro/jarvis/pull/14"
         }
       ],
@@ -1436,6 +1436,19 @@
           "title_xml": "fix(ingest): switch FIRMS feed to VIIRS_NOAA20_NRT (Suomi NPP data ended 2 Nov 2026)",
           "updated_at": "2026-11-12T09:55:28Z",
           "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/8"
+        },
+        {
+          "closed_at": null,
+          "created_at": "2026-12-15T23:36:46Z",
+          "draft": false,
+          "merged_at": null,
+          "number": 9,
+          "status": "open",
+          "title": "docs: describe Wildfire Watch as a completed project",
+          "title_markdown": "docs: describe Wildfire Watch as a completed project",
+          "title_xml": "docs: describe Wildfire Watch as a completed project",
+          "updated_at": "2026-12-15T23:36:47Z",
+          "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/9"
         }
       ],
       "recent_open_issues": [],
@@ -1445,6 +1458,73 @@
   ],
   "schema_version": 1,
   "timeline": [
+    {
+      "kind": "pull_request",
+      "number": 9,
+      "occurred_at": "2026-12-15T23:36:46Z",
+      "repository": "DoArtMonteiro/wildfire-watch",
+      "status": "open",
+      "title": "docs: describe Wildfire Watch as a completed project",
+      "title_markdown": "docs: describe Wildfire Watch as a completed project",
+      "title_xml": "docs: describe Wildfire Watch as a completed project",
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/9"
+    },
+    {
+      "conclusion": "success",
+      "kind": "workflow_run",
+      "name": "CI",
+      "occurred_at": "2026-12-15T23:36:25Z",
+      "repository": "DoArtMonteiro/callbrief",
+      "sha": "93947e15c879bea1a0e81135800b1cf9451103c6",
+      "status": "completed",
+      "url": "https://github.com/DoArtMonteiro/callbrief/actions/runs/49675400556"
+    },
+    {
+      "kind": "pull_request",
+      "number": 8,
+      "occurred_at": "2026-12-15T23:36:22Z",
+      "repository": "DoArtMonteiro/callbrief",
+      "status": "merged",
+      "title": "docs: use the current GitHub handle in README links",
+      "title_markdown": "docs: use the current GitHub handle in README links",
+      "title_xml": "docs: use the current GitHub handle in README links",
+      "url": "https://github.com/DoArtMonteiro/callbrief/pull/8"
+    },
+    {
+      "conclusion": "success",
+      "kind": "workflow_run",
+      "name": "CI",
+      "occurred_at": "2026-12-15T23:36:21Z",
+      "repository": "DoArtMonteiro/jarvis",
+      "sha": "3d2f5d3b6f25f06779a0805969020082fdd1e09e",
+      "status": "completed",
+      "url": "https://github.com/DoArtMonteiro/jarvis/actions/runs/49675389319"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-15T23:36:21Z",
+      "repository": "DoArtMonteiro/callbrief",
+      "sha": "93947e15c879bea1a0e81135800b1cf9451103c6",
+      "url": "https://github.com/DoArtMonteiro/callbrief/commit/93947e15c879bea1a0e81135800b1cf9451103c6"
+    },
+    {
+      "kind": "pull_request",
+      "number": 14,
+      "occurred_at": "2026-12-15T23:36:18Z",
+      "repository": "DoArtMonteiro/jarvis",
+      "status": "merged",
+      "title": "docs: use the current GitHub handle in README links",
+      "title_markdown": "docs: use the current GitHub handle in README links",
+      "title_xml": "docs: use the current GitHub handle in README links",
+      "url": "https://github.com/DoArtMonteiro/jarvis/pull/14"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-15T23:36:17Z",
+      "repository": "DoArtMonteiro/jarvis",
+      "sha": "3d2f5d3b6f25f06779a0805969020082fdd1e09e",
+      "url": "https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e"
+    },
     {
       "kind": "pull_request",
       "number": 40,
@@ -1593,28 +1673,6 @@
       "title_markdown": "docs: use the current GitHub handle in README links",
       "title_xml": "docs: use the current GitHub handle in README links",
       "url": "https://github.com/DoArtMonteiro/murdoku/pull/3"
-    },
-    {
-      "kind": "pull_request",
-      "number": 8,
-      "occurred_at": "2026-11-12T09:31:29Z",
-      "repository": "DoArtMonteiro/callbrief",
-      "status": "open",
-      "title": "docs: use the current GitHub handle in README links",
-      "title_markdown": "docs: use the current GitHub handle in README links",
-      "title_xml": "docs: use the current GitHub handle in README links",
-      "url": "https://github.com/DoArtMonteiro/callbrief/pull/8"
-    },
-    {
-      "kind": "pull_request",
-      "number": 14,
-      "occurred_at": "2026-11-12T09:31:24Z",
-      "repository": "DoArtMonteiro/jarvis",
-      "status": "open",
-      "title": "docs: use the current GitHub handle in README links",
-      "title_markdown": "docs: use the current GitHub handle in README links",
-      "title_xml": "docs: use the current GitHub handle in README links",
-      "url": "https://github.com/DoArtMonteiro/jarvis/pull/14"
     },
     {
       "kind": "pull_request",
@@ -1848,16 +1906,6 @@
       "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/13"
     },
     {
-      "conclusion": "success",
-      "kind": "workflow_run",
-      "name": "CI",
-      "occurred_at": "2026-10-30T08:50:40Z",
-      "repository": "DoArtMonteiro/callbrief",
-      "sha": "3c6497937303589124a425c85ac42f347530a267",
-      "status": "completed",
-      "url": "https://github.com/DoArtMonteiro/callbrief/actions/runs/41029184804"
-    },
-    {
       "kind": "pull_request",
       "number": 7,
       "occurred_at": "2026-10-30T08:50:37Z",
@@ -1869,23 +1917,6 @@
       "url": "https://github.com/DoArtMonteiro/callbrief/pull/7"
     },
     {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-10-30T08:50:37Z",
-      "repository": "DoArtMonteiro/callbrief",
-      "sha": "3c6497937303589124a425c85ac42f347530a267",
-      "url": "https://github.com/DoArtMonteiro/callbrief/commit/3c6497937303589124a425c85ac42f347530a267"
-    },
-    {
-      "conclusion": "success",
-      "kind": "workflow_run",
-      "name": "CI",
-      "occurred_at": "2026-10-30T08:50:07Z",
-      "repository": "DoArtMonteiro/jarvis",
-      "sha": "4ff0012223cf9e0af262e58442cfbe6bfc2f4d82",
-      "status": "completed",
-      "url": "https://github.com/DoArtMonteiro/jarvis/actions/runs/41029122176"
-    },
-    {
       "kind": "pull_request",
       "number": 13,
       "occurred_at": "2026-10-30T08:50:05Z",
@@ -1895,13 +1926,6 @@
       "title_markdown": "docs: describe runtime boundaries and Donna V1",
       "title_xml": "docs: describe runtime boundaries and Donna V1",
       "url": "https://github.com/DoArtMonteiro/jarvis/pull/13"
-    },
-    {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-10-30T08:50:04Z",
-      "repository": "DoArtMonteiro/jarvis",
-      "sha": "4ff0012223cf9e0af262e58442cfbe6bfc2f4d82",
-      "url": "https://github.com/DoArtMonteiro/jarvis/commit/4ff0012223cf9e0af262e58442cfbe6bfc2f4d82"
     },
     {
       "kind": "pull_request",
