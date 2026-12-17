@@ -34,7 +34,7 @@ Source: GitHub's public REST API. This summary reports repository facts; it does
 - Latest default-branch commit: [3d2f5d3b](https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e) on 15 Dec 2026.
 - Latest public release: none recorded.
 - Open issues: 0.
-- Pull requests: 0 draft, 0 open, 14 merged, 0 closed without merge.
+- Pull requests: 1 draft, 0 open, 14 merged, 0 closed without merge.
 - Closed milestones: 0.
 - Latest default-branch workflow: [CI: success](https://github.com/DoArtMonteiro/jarvis/actions/runs/49675389319) on 15 Dec 2026.
 
@@ -76,6 +76,7 @@ Source: GitHub's public REST API. This summary reports repository facts; it does
 
 ## Recent repository events
 
+- [17 Dec 2026 · DoArtMonteiro/jarvis · pull request #15 · draft · Voice v1: push\-to\-talk slice \(ADR 0025\), for review](https://github.com/DoArtMonteiro/jarvis/pull/15)
 - [15 Dec 2026 · DoArtMonteiro/wildfire-watch · pull request #9 · open · docs: describe Wildfire Watch as a completed project](https://github.com/DoArtMonteiro/wildfire-watch/pull/9)
 - [15 Dec 2026 · DoArtMonteiro/callbrief · workflow · CI · success](https://github.com/DoArtMonteiro/callbrief/actions/runs/49675400556)
 - [15 Dec 2026 · DoArtMonteiro/callbrief · pull request #8 · merged · docs: use the current GitHub handle in README links](https://github.com/DoArtMonteiro/callbrief/pull/8)
@@ -83,4 +84,3 @@ Source: GitHub's public REST API. This summary reports repository facts; it does
 - [15 Dec 2026 · DoArtMonteiro/callbrief · default-branch commit · 93947e15](https://github.com/DoArtMonteiro/callbrief/commit/93947e15c879bea1a0e81135800b1cf9451103c6)
 - [15 Dec 2026 · DoArtMonteiro/jarvis · pull request #14 · merged · docs: use the current GitHub handle in README links](https://github.com/DoArtMonteiro/jarvis/pull/14)
 - [15 Dec 2026 · DoArtMonteiro/jarvis · default-branch commit · 3d2f5d3b](https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e)
-- [28 Nov 2026 · DoArtMonteiro/autonomous-systems-vv-lab · pull request #40 · draft · feat: runtime guards for development Studio and Cinematic builds \(M20 safeguard\)](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/40)

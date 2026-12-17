@@ -1,19 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="830" viewBox="0 0 1200 830" role="img" aria-labelledby="title desc">
   <title id="title">GitHub public contributions</title>
-  <desc id="desc">Isometric public commit calendar from 17 Dec 2025 to 16 Dec 2026. 365 dated cells include zero-count days; 1096 contributions across 85 active days. Cell height is linear within this snapshot, at 0.576923076923 SVG units per contribution, with a maximum bar height of 75 units. Source scope: GitHub GraphQL contribution-calendar days visible to the public; the request uses no read:user scope and does not request restricted-contribution fields. Aggregate counts do not measure work quality or intensity.</desc>
+  <desc id="desc">Isometric public commit calendar from 18 Dec 2025 to 17 Dec 2026. 365 dated cells include zero-count days; 1221 contributions across 86 active days. Cell height is linear within this snapshot, at 0.576923076923 SVG units per contribution, with a maximum bar height of 75 units. Source scope: GitHub GraphQL contribution-calendar days visible to the public; the request uses no read:user scope and does not request restricted-contribution fields. Aggregate counts do not measure work quality or intensity.</desc>
   <style>text{font-family:Arial,sans-serif}.muted{font-size:13px}.grid-line{stroke:#394547}.accent{fill:#a1cf74}</style>
   <rect width="1200" height="830" fill="#15191b"/>
   <text x="34" y="42" fill="#f0f4f1" font-size="27" font-weight="700">GitHub public contributions</text>
-  <text x="34" y="69" fill="#bcc7c3" font-size="12">Data through 16 Dec 2026 · 1096 contributions across 85 active days; 365 dated days.</text>
+  <text x="34" y="69" fill="#bcc7c3" font-size="12">Data through 17 Dec 2026 · 1221 contributions across 86 active days; 365 dated days.</text>
 
 <text x="34" y="101" fill="#bcc7c3" font-size="13">Source scope: GitHub GraphQL contribution-calendar days visible to the public; the request uses no read:user scope and does not request restricted-contribution fields. All 365 dated cells are shown, including zeros; totals do not measure work quality or intensity.</text>
-<g class="day level-0" data-date="2025-12-17" data-count="0" data-level="0" data-height="0"><title>2025-12-17: 0 contributions</title>
-<polygon class="top level-0" points="86,244 104,252 86,260 68,252" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
-</g>
-<text x="81" y="231.0" fill="#bcc7c3" font-size="11">Dec 2025</text>
 <g class="day level-0" data-date="2025-12-18" data-count="0" data-level="0" data-height="0"><title>2025-12-18: 0 contributions</title>
 <polygon class="top level-0" points="68,252 86,260 68,268 50,260" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
 </g>
+<text x="63" y="239.0" fill="#bcc7c3" font-size="11">Dec 2025</text>
 <g class="day level-0" data-date="2025-12-19" data-count="0" data-level="0" data-height="0"><title>2025-12-19: 0 contributions</title>
 <polygon class="top level-0" points="50,260 68,268 50,276 32,268" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
 </g>
@@ -636,53 +633,53 @@
 <g class="day level-0" data-date="2026-07-11" data-count="0" data-level="0" data-height="0"><title>2026-07-11: 0 contributions</title>
 <polygon class="top level-0" points="554,500 572,508 554,516 536,508" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-1" data-date="2026-07-12" data-count="4" data-level="1" data-height="2.30769230769"><title>2026-07-12: 4 contributions</title>
-<polygon points="680,457.692307692 662,465.692307692 662,468 680,460" fill="#3d5740"/>
-<polygon points="698,465.692307692 680,473.692307692 680,476 698,468" fill="#435e46"/>
-<polygon class="top level-1" points="680,457.692307692 698,465.692307692 680,473.692307692 662,465.692307692" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-07-12" data-count="7" data-level="2" data-height="4.03846153846"><title>2026-07-12: 7 contributions</title>
+<polygon points="680,455.961538462 662,463.961538462 662,468 680,460" fill="#5c7d4d"/>
+<polygon points="698,463.961538462 680,471.961538462 680,476 698,468" fill="#648854"/>
+<polygon class="top level-2" points="680,455.961538462 698,463.961538462 680,471.961538462 662,463.961538462" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-07-13" data-count="12" data-level="2" data-height="6.92307692308"><title>2026-07-13: 12 contributions</title>
-<polygon points="662,461.076923077 644,469.076923077 644,476 662,468" fill="#5c7d4d"/>
-<polygon points="680,469.076923077 662,477.076923077 662,484 680,476" fill="#648854"/>
-<polygon class="top level-2" points="662,461.076923077 680,469.076923077 662,477.076923077 644,469.076923077" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-3" data-date="2026-07-13" data-count="23" data-level="3" data-height="13.2692307692"><title>2026-07-13: 23 contributions</title>
+<polygon points="662,454.730769231 644,462.730769231 644,476 662,468" fill="#779653"/>
+<polygon points="680,462.730769231 662,470.730769231 662,484 680,476" fill="#83a85e"/>
+<polygon class="top level-3" points="662,454.730769231 680,462.730769231 662,470.730769231 644,462.730769231" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-1" data-date="2026-07-14" data-count="2" data-level="1" data-height="1.15384615385"><title>2026-07-14: 2 contributions</title>
-<polygon points="644,474.846153846 626,482.846153846 626,484 644,476" fill="#3d5740"/>
-<polygon points="662,482.846153846 644,490.846153846 644,492 662,484" fill="#435e46"/>
-<polygon class="top level-1" points="644,474.846153846 662,482.846153846 644,490.846153846 626,482.846153846" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-1" data-date="2026-07-14" data-count="4" data-level="1" data-height="2.30769230769"><title>2026-07-14: 4 contributions</title>
+<polygon points="644,473.692307692 626,481.692307692 626,484 644,476" fill="#3d5740"/>
+<polygon points="662,481.692307692 644,489.692307692 644,492 662,484" fill="#435e46"/>
+<polygon class="top level-1" points="644,473.692307692 662,481.692307692 644,489.692307692 626,481.692307692" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <g class="day level-0" data-date="2026-07-15" data-count="0" data-level="0" data-height="0"><title>2026-07-15: 0 contributions</title>
 <polygon class="top level-0" points="626,484 644,492 626,500 608,492" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-07-16" data-count="6" data-level="2" data-height="3.46153846154"><title>2026-07-16: 6 contributions</title>
-<polygon points="608,488.538461538 590,496.538461538 590,500 608,492" fill="#5c7d4d"/>
-<polygon points="626,496.538461538 608,504.538461538 608,508 626,500" fill="#648854"/>
-<polygon class="top level-2" points="608,488.538461538 626,496.538461538 608,504.538461538 590,496.538461538" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-07-16" data-count="12" data-level="2" data-height="6.92307692308"><title>2026-07-16: 12 contributions</title>
+<polygon points="608,485.076923077 590,493.076923077 590,500 608,492" fill="#5c7d4d"/>
+<polygon points="626,493.076923077 608,501.076923077 608,508 626,500" fill="#648854"/>
+<polygon class="top level-2" points="608,485.076923077 626,493.076923077 608,501.076923077 590,493.076923077" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-1" data-date="2026-07-17" data-count="5" data-level="1" data-height="2.88461538462"><title>2026-07-17: 5 contributions</title>
-<polygon points="590,497.115384615 572,505.115384615 572,508 590,500" fill="#3d5740"/>
-<polygon points="608,505.115384615 590,513.115384615 590,516 608,508" fill="#435e46"/>
-<polygon class="top level-1" points="590,497.115384615 608,505.115384615 590,513.115384615 572,505.115384615" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-07-17" data-count="10" data-level="2" data-height="5.76923076923"><title>2026-07-17: 10 contributions</title>
+<polygon points="590,494.230769231 572,502.230769231 572,508 590,500" fill="#5c7d4d"/>
+<polygon points="608,502.230769231 590,510.230769231 590,516 608,508" fill="#648854"/>
+<polygon class="top level-2" points="590,494.230769231 608,502.230769231 590,510.230769231 572,502.230769231" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-3" data-date="2026-07-18" data-count="16" data-level="3" data-height="9.23076923077"><title>2026-07-18: 16 contributions</title>
-<polygon points="572,498.769230769 554,506.769230769 554,516 572,508" fill="#779653"/>
-<polygon points="590,506.769230769 572,514.769230769 572,524 590,516" fill="#83a85e"/>
-<polygon class="top level-3" points="572,498.769230769 590,506.769230769 572,514.769230769 554,506.769230769" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-4" data-date="2026-07-18" data-count="32" data-level="4" data-height="18.4615384615"><title>2026-07-18: 32 contributions</title>
+<polygon points="572,489.538461538 554,497.538461538 554,516 572,508" fill="#9fb96a"/>
+<polygon points="590,497.538461538 572,505.538461538 572,524 590,516" fill="#b0ca79"/>
+<polygon class="top level-4" points="572,489.538461538 590,497.538461538 572,505.538461538 554,497.538461538" fill="#c0d987" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-07-19" data-count="8" data-level="2" data-height="4.61538461538"><title>2026-07-19: 8 contributions</title>
-<polygon points="698,463.384615385 680,471.384615385 680,476 698,468" fill="#5c7d4d"/>
-<polygon points="716,471.384615385 698,479.384615385 698,484 716,476" fill="#648854"/>
-<polygon class="top level-2" points="698,463.384615385 716,471.384615385 698,479.384615385 680,471.384615385" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-3" data-date="2026-07-19" data-count="16" data-level="3" data-height="9.23076923077"><title>2026-07-19: 16 contributions</title>
+<polygon points="698,458.769230769 680,466.769230769 680,476 698,468" fill="#779653"/>
+<polygon points="716,466.769230769 698,474.769230769 698,484 716,476" fill="#83a85e"/>
+<polygon class="top level-3" points="698,458.769230769 716,466.769230769 698,474.769230769 680,466.769230769" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-1" data-date="2026-07-20" data-count="3" data-level="1" data-height="1.73076923077"><title>2026-07-20: 3 contributions</title>
-<polygon points="680,474.269230769 662,482.269230769 662,484 680,476" fill="#3d5740"/>
-<polygon points="698,482.269230769 680,490.269230769 680,492 698,484" fill="#435e46"/>
-<polygon class="top level-1" points="680,474.269230769 698,482.269230769 680,490.269230769 662,482.269230769" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-07-20" data-count="6" data-level="2" data-height="3.46153846154"><title>2026-07-20: 6 contributions</title>
+<polygon points="680,472.538461538 662,480.538461538 662,484 680,476" fill="#5c7d4d"/>
+<polygon points="698,480.538461538 680,488.538461538 680,492 698,484" fill="#648854"/>
+<polygon class="top level-2" points="680,472.538461538 698,480.538461538 680,488.538461538 662,480.538461538" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-07-21" data-count="11" data-level="2" data-height="6.34615384615"><title>2026-07-21: 11 contributions</title>
-<polygon points="662,477.653846154 644,485.653846154 644,492 662,484" fill="#5c7d4d"/>
-<polygon points="680,485.653846154 662,493.653846154 662,500 680,492" fill="#648854"/>
-<polygon class="top level-2" points="662,477.653846154 680,485.653846154 662,493.653846154 644,485.653846154" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-3" data-date="2026-07-21" data-count="22" data-level="3" data-height="12.6923076923"><title>2026-07-21: 22 contributions</title>
+<polygon points="662,471.307692308 644,479.307692308 644,492 662,484" fill="#779653"/>
+<polygon points="680,479.307692308 662,487.307692308 662,500 680,492" fill="#83a85e"/>
+<polygon class="top level-3" points="662,471.307692308 680,479.307692308 662,487.307692308 644,479.307692308" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <g class="day level-0" data-date="2026-07-22" data-count="0" data-level="0" data-height="0"><title>2026-07-22: 0 contributions</title>
 <polygon class="top level-0" points="644,492 662,500 644,508 626,500" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
@@ -696,15 +693,15 @@
 <g class="day level-0" data-date="2026-07-25" data-count="0" data-level="0" data-height="0"><title>2026-07-25: 0 contributions</title>
 <polygon class="top level-0" points="590,516 608,524 590,532 572,524" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-3" data-date="2026-07-26" data-count="18" data-level="3" data-height="10.3846153846"><title>2026-07-26: 18 contributions</title>
-<polygon points="716,465.615384615 698,473.615384615 698,484 716,476" fill="#779653"/>
-<polygon points="734,473.615384615 716,481.615384615 716,492 734,484" fill="#83a85e"/>
-<polygon class="top level-3" points="716,465.615384615 734,473.615384615 716,481.615384615 698,473.615384615" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-4" data-date="2026-07-26" data-count="36" data-level="4" data-height="20.7692307692"><title>2026-07-26: 36 contributions</title>
+<polygon points="716,455.230769231 698,463.230769231 698,484 716,476" fill="#9fb96a"/>
+<polygon points="734,463.230769231 716,471.230769231 716,492 734,484" fill="#b0ca79"/>
+<polygon class="top level-4" points="716,455.230769231 734,463.230769231 716,471.230769231 698,463.230769231" fill="#c0d987" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-3" data-date="2026-07-27" data-count="14" data-level="3" data-height="8.07692307692"><title>2026-07-27: 14 contributions</title>
-<polygon points="698,475.923076923 680,483.923076923 680,492 698,484" fill="#779653"/>
-<polygon points="716,483.923076923 698,491.923076923 698,500 716,492" fill="#83a85e"/>
-<polygon class="top level-3" points="698,475.923076923 716,483.923076923 698,491.923076923 680,483.923076923" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-4" data-date="2026-07-27" data-count="26" data-level="4" data-height="15"><title>2026-07-27: 26 contributions</title>
+<polygon points="698,469 680,477 680,492 698,484" fill="#9fb96a"/>
+<polygon points="716,477 698,485 698,500 716,492" fill="#b0ca79"/>
+<polygon class="top level-4" points="698,469 716,477 698,485 680,477" fill="#c0d987" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <g class="day level-2" data-date="2026-07-28" data-count="11" data-level="2" data-height="6.34615384615"><title>2026-07-28: 11 contributions</title>
 <polygon points="680,485.653846154 662,493.653846154 662,500 680,492" fill="#5c7d4d"/>
@@ -743,15 +740,15 @@
 <g class="day level-0" data-date="2026-08-04" data-count="0" data-level="0" data-height="0"><title>2026-08-04: 0 contributions</title>
 <polygon class="top level-0" points="698,500 716,508 698,516 680,508" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-1" data-date="2026-08-05" data-count="5" data-level="1" data-height="2.88461538462"><title>2026-08-05: 5 contributions</title>
-<polygon points="680,505.115384615 662,513.115384615 662,516 680,508" fill="#3d5740"/>
-<polygon points="698,513.115384615 680,521.115384615 680,524 698,516" fill="#435e46"/>
-<polygon class="top level-1" points="680,505.115384615 698,513.115384615 680,521.115384615 662,513.115384615" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-08-05" data-count="8" data-level="2" data-height="4.61538461538"><title>2026-08-05: 8 contributions</title>
+<polygon points="680,503.384615385 662,511.384615385 662,516 680,508" fill="#5c7d4d"/>
+<polygon points="698,511.384615385 680,519.384615385 680,524 698,516" fill="#648854"/>
+<polygon class="top level-2" points="680,503.384615385 698,511.384615385 680,519.384615385 662,511.384615385" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-1" data-date="2026-08-06" data-count="4" data-level="1" data-height="2.30769230769"><title>2026-08-06: 4 contributions</title>
-<polygon points="662,513.692307692 644,521.692307692 644,524 662,516" fill="#3d5740"/>
-<polygon points="680,521.692307692 662,529.692307692 662,532 680,524" fill="#435e46"/>
-<polygon class="top level-1" points="662,513.692307692 680,521.692307692 662,529.692307692 644,521.692307692" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-1" data-date="2026-08-06" data-count="5" data-level="1" data-height="2.88461538462"><title>2026-08-06: 5 contributions</title>
+<polygon points="662,513.115384615 644,521.115384615 644,524 662,516" fill="#3d5740"/>
+<polygon points="680,521.115384615 662,529.115384615 662,532 680,524" fill="#435e46"/>
+<polygon class="top level-1" points="662,513.115384615 680,521.115384615 662,529.115384615 644,521.115384615" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <g class="day level-1" data-date="2026-08-07" data-count="1" data-level="1" data-height="0.576923076923"><title>2026-08-07: 1 contributions</title>
 <polygon points="644,523.423076923 626,531.423076923 626,532 644,524" fill="#3d5740"/>
@@ -776,25 +773,25 @@
 <polygon points="734,515.423076923 716,523.423076923 716,524 734,516" fill="#435e46"/>
 <polygon class="top level-1" points="716,507.423076923 734,515.423076923 716,523.423076923 698,515.423076923" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-08-12" data-count="7" data-level="2" data-height="4.03846153846"><title>2026-08-12: 7 contributions</title>
-<polygon points="698,511.961538462 680,519.961538462 680,524 698,516" fill="#5c7d4d"/>
-<polygon points="716,519.961538462 698,527.961538462 698,532 716,524" fill="#648854"/>
-<polygon class="top level-2" points="698,511.961538462 716,519.961538462 698,527.961538462 680,519.961538462" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-08-12" data-count="9" data-level="2" data-height="5.19230769231"><title>2026-08-12: 9 contributions</title>
+<polygon points="698,510.807692308 680,518.807692308 680,524 698,516" fill="#5c7d4d"/>
+<polygon points="716,518.807692308 698,526.807692308 698,532 716,524" fill="#648854"/>
+<polygon class="top level-2" points="698,510.807692308 716,518.807692308 698,526.807692308 680,518.807692308" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-08-13" data-count="9" data-level="2" data-height="5.19230769231"><title>2026-08-13: 9 contributions</title>
-<polygon points="680,518.807692308 662,526.807692308 662,532 680,524" fill="#5c7d4d"/>
-<polygon points="698,526.807692308 680,534.807692308 680,540 698,532" fill="#648854"/>
-<polygon class="top level-2" points="680,518.807692308 698,526.807692308 680,534.807692308 662,526.807692308" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-08-13" data-count="11" data-level="2" data-height="6.34615384615"><title>2026-08-13: 11 contributions</title>
+<polygon points="680,517.653846154 662,525.653846154 662,532 680,524" fill="#5c7d4d"/>
+<polygon points="698,525.653846154 680,533.653846154 680,540 698,532" fill="#648854"/>
+<polygon class="top level-2" points="680,517.653846154 698,525.653846154 680,533.653846154 662,525.653846154" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-08-14" data-count="9" data-level="2" data-height="5.19230769231"><title>2026-08-14: 9 contributions</title>
-<polygon points="662,526.807692308 644,534.807692308 644,540 662,532" fill="#5c7d4d"/>
-<polygon points="680,534.807692308 662,542.807692308 662,548 680,540" fill="#648854"/>
-<polygon class="top level-2" points="662,526.807692308 680,534.807692308 662,542.807692308 644,534.807692308" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-08-14" data-count="10" data-level="2" data-height="5.76923076923"><title>2026-08-14: 10 contributions</title>
+<polygon points="662,526.230769231 644,534.230769231 644,540 662,532" fill="#5c7d4d"/>
+<polygon points="680,534.230769231 662,542.230769231 662,548 680,540" fill="#648854"/>
+<polygon class="top level-2" points="662,526.230769231 680,534.230769231 662,542.230769231 644,534.230769231" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-08-15" data-count="7" data-level="2" data-height="4.03846153846"><title>2026-08-15: 7 contributions</title>
-<polygon points="644,535.961538462 626,543.961538462 626,548 644,540" fill="#5c7d4d"/>
-<polygon points="662,543.961538462 644,551.961538462 644,556 662,548" fill="#648854"/>
-<polygon class="top level-2" points="644,535.961538462 662,543.961538462 644,551.961538462 626,543.961538462" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-08-15" data-count="8" data-level="2" data-height="4.61538461538"><title>2026-08-15: 8 contributions</title>
+<polygon points="644,535.384615385 626,543.384615385 626,548 644,540" fill="#5c7d4d"/>
+<polygon points="662,543.384615385 644,551.384615385 644,556 662,548" fill="#648854"/>
+<polygon class="top level-2" points="644,535.384615385 662,543.384615385 644,551.384615385 626,543.384615385" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <g class="day level-2" data-date="2026-08-16" data-count="12" data-level="2" data-height="6.92307692308"><title>2026-08-16: 12 contributions</title>
 <polygon points="770,493.076923077 752,501.076923077 752,508 770,500" fill="#5c7d4d"/>
@@ -947,15 +944,15 @@
 <g class="day level-0" data-date="2026-09-26" data-count="0" data-level="0" data-height="0"><title>2026-09-26: 0 contributions</title>
 <polygon class="top level-0" points="752,588 770,596 752,604 734,596" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-3" data-date="2026-09-27" data-count="16" data-level="3" data-height="9.23076923077"><title>2026-09-27: 16 contributions</title>
-<polygon points="878,538.769230769 860,546.769230769 860,556 878,548" fill="#779653"/>
-<polygon points="896,546.769230769 878,554.769230769 878,564 896,556" fill="#83a85e"/>
-<polygon class="top level-3" points="878,538.769230769 896,546.769230769 878,554.769230769 860,546.769230769" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-3" data-date="2026-09-27" data-count="17" data-level="3" data-height="9.80769230769"><title>2026-09-27: 17 contributions</title>
+<polygon points="878,538.192307692 860,546.192307692 860,556 878,548" fill="#779653"/>
+<polygon points="896,546.192307692 878,554.192307692 878,564 896,556" fill="#83a85e"/>
+<polygon class="top level-3" points="878,538.192307692 896,546.192307692 878,554.192307692 860,546.192307692" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-09-28" data-count="9" data-level="2" data-height="5.19230769231"><title>2026-09-28: 9 contributions</title>
-<polygon points="860,550.807692308 842,558.807692308 842,564 860,556" fill="#5c7d4d"/>
-<polygon points="878,558.807692308 860,566.807692308 860,572 878,564" fill="#648854"/>
-<polygon class="top level-2" points="860,550.807692308 878,558.807692308 860,566.807692308 842,558.807692308" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-09-28" data-count="11" data-level="2" data-height="6.34615384615"><title>2026-09-28: 11 contributions</title>
+<polygon points="860,549.653846154 842,557.653846154 842,564 860,556" fill="#5c7d4d"/>
+<polygon points="878,557.653846154 860,565.653846154 860,572 878,564" fill="#648854"/>
+<polygon class="top level-2" points="860,549.653846154 878,557.653846154 860,565.653846154 842,557.653846154" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <g class="day level-0" data-date="2026-09-29" data-count="0" data-level="0" data-height="0"><title>2026-09-29: 0 contributions</title>
 <polygon class="top level-0" points="842,564 860,572 842,580 824,572" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
@@ -971,40 +968,40 @@
 <polygon class="top level-1" points="806,578.269230769 824,586.269230769 806,594.269230769 788,586.269230769" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <text x="801" y="565.2692307692307" fill="#bcc7c3" font-size="11">Oct 2026</text>
-<g class="day level-1" data-date="2026-10-02" data-count="5" data-level="1" data-height="2.88461538462"><title>2026-10-02: 5 contributions</title>
-<polygon points="788,585.115384615 770,593.115384615 770,596 788,588" fill="#3d5740"/>
-<polygon points="806,593.115384615 788,601.115384615 788,604 806,596" fill="#435e46"/>
-<polygon class="top level-1" points="788,585.115384615 806,593.115384615 788,601.115384615 770,593.115384615" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-10-02" data-count="6" data-level="2" data-height="3.46153846154"><title>2026-10-02: 6 contributions</title>
+<polygon points="788,584.538461538 770,592.538461538 770,596 788,588" fill="#5c7d4d"/>
+<polygon points="806,592.538461538 788,600.538461538 788,604 806,596" fill="#648854"/>
+<polygon class="top level-2" points="788,584.538461538 806,592.538461538 788,600.538461538 770,592.538461538" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-1" data-date="2026-10-03" data-count="5" data-level="1" data-height="2.88461538462"><title>2026-10-03: 5 contributions</title>
-<polygon points="770,593.115384615 752,601.115384615 752,604 770,596" fill="#3d5740"/>
-<polygon points="788,601.115384615 770,609.115384615 770,612 788,604" fill="#435e46"/>
-<polygon class="top level-1" points="770,593.115384615 788,601.115384615 770,609.115384615 752,601.115384615" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-10-03" data-count="6" data-level="2" data-height="3.46153846154"><title>2026-10-03: 6 contributions</title>
+<polygon points="770,592.538461538 752,600.538461538 752,604 770,596" fill="#5c7d4d"/>
+<polygon points="788,600.538461538 770,608.538461538 770,612 788,604" fill="#648854"/>
+<polygon class="top level-2" points="770,592.538461538 788,600.538461538 770,608.538461538 752,600.538461538" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-10-04" data-count="6" data-level="2" data-height="3.46153846154"><title>2026-10-04: 6 contributions</title>
-<polygon points="896,552.538461538 878,560.538461538 878,564 896,556" fill="#5c7d4d"/>
-<polygon points="914,560.538461538 896,568.538461538 896,572 914,564" fill="#648854"/>
-<polygon class="top level-2" points="896,552.538461538 914,560.538461538 896,568.538461538 878,560.538461538" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-10-04" data-count="7" data-level="2" data-height="4.03846153846"><title>2026-10-04: 7 contributions</title>
+<polygon points="896,551.961538462 878,559.961538462 878,564 896,556" fill="#5c7d4d"/>
+<polygon points="914,559.961538462 896,567.961538462 896,572 914,564" fill="#648854"/>
+<polygon class="top level-2" points="896,551.961538462 914,559.961538462 896,567.961538462 878,559.961538462" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <g class="day level-1" data-date="2026-10-05" data-count="1" data-level="1" data-height="0.576923076923"><title>2026-10-05: 1 contributions</title>
 <polygon points="878,563.423076923 860,571.423076923 860,572 878,564" fill="#3d5740"/>
 <polygon points="896,571.423076923 878,579.423076923 878,580 896,572" fill="#435e46"/>
 <polygon class="top level-1" points="878,563.423076923 896,571.423076923 878,579.423076923 860,571.423076923" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-1" data-date="2026-10-06" data-count="5" data-level="1" data-height="2.88461538462"><title>2026-10-06: 5 contributions</title>
-<polygon points="860,569.115384615 842,577.115384615 842,580 860,572" fill="#3d5740"/>
-<polygon points="878,577.115384615 860,585.115384615 860,588 878,580" fill="#435e46"/>
-<polygon class="top level-1" points="860,569.115384615 878,577.115384615 860,585.115384615 842,577.115384615" fill="#49644b" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-10-06" data-count="8" data-level="2" data-height="4.61538461538"><title>2026-10-06: 8 contributions</title>
+<polygon points="860,567.384615385 842,575.384615385 842,580 860,572" fill="#5c7d4d"/>
+<polygon points="878,575.384615385 860,583.384615385 860,588 878,580" fill="#648854"/>
+<polygon class="top level-2" points="860,567.384615385 878,575.384615385 860,583.384615385 842,575.384615385" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-10-07" data-count="11" data-level="2" data-height="6.34615384615"><title>2026-10-07: 11 contributions</title>
-<polygon points="842,573.653846154 824,581.653846154 824,588 842,580" fill="#5c7d4d"/>
-<polygon points="860,581.653846154 842,589.653846154 842,596 860,588" fill="#648854"/>
-<polygon class="top level-2" points="842,573.653846154 860,581.653846154 842,589.653846154 824,581.653846154" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-3" data-date="2026-10-07" data-count="13" data-level="3" data-height="7.5"><title>2026-10-07: 13 contributions</title>
+<polygon points="842,572.5 824,580.5 824,588 842,580" fill="#779653"/>
+<polygon points="860,580.5 842,588.5 842,596 860,588" fill="#83a85e"/>
+<polygon class="top level-3" points="842,572.5 860,580.5 842,588.5 824,580.5" fill="#93b96c" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<g class="day level-2" data-date="2026-10-08" data-count="9" data-level="2" data-height="5.19230769231"><title>2026-10-08: 9 contributions</title>
-<polygon points="824,582.807692308 806,590.807692308 806,596 824,588" fill="#5c7d4d"/>
-<polygon points="842,590.807692308 824,598.807692308 824,604 842,596" fill="#648854"/>
-<polygon class="top level-2" points="824,582.807692308 842,590.807692308 824,598.807692308 806,590.807692308" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+<g class="day level-2" data-date="2026-10-08" data-count="11" data-level="2" data-height="6.34615384615"><title>2026-10-08: 11 contributions</title>
+<polygon points="824,581.653846154 806,589.653846154 806,596 824,588" fill="#5c7d4d"/>
+<polygon points="842,589.653846154 824,597.653846154 824,604 842,596" fill="#648854"/>
+<polygon class="top level-2" points="824,581.653846154 842,589.653846154 824,597.653846154 806,589.653846154" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
 </g>
 <g class="day level-1" data-date="2026-10-09" data-count="1" data-level="1" data-height="0.576923076923"><title>2026-10-09: 1 contributions</title>
 <polygon points="806,595.423076923 788,603.423076923 788,604 806,596" fill="#3d5740"/>
@@ -1285,8 +1282,13 @@
 <g class="day level-0" data-date="2026-12-16" data-count="0" data-level="0" data-height="0"><title>2026-12-16: 0 contributions</title>
 <polygon class="top level-0" points="1022,660 1040,668 1022,676 1004,668" fill="#283033" stroke="#15191b" stroke-width="0.7"/>
 </g>
-<text x="34" y="730" fill="#f0f4f1" font-size="14" font-weight="700">Start: 17 Dec 2025</text>
-<text x="870" y="730" fill="#f0f4f1" font-size="14" font-weight="700">End: 16 Dec 2026</text>
+<g class="day level-2" data-date="2026-12-17" data-count="7" data-level="2" data-height="4.03846153846"><title>2026-12-17: 7 contributions</title>
+<polygon points="1004,663.961538462 986,671.961538462 986,676 1004,668" fill="#5c7d4d"/>
+<polygon points="1022,671.961538462 1004,679.961538462 1004,684 1022,676" fill="#648854"/>
+<polygon class="top level-2" points="1004,663.961538462 1022,671.961538462 1004,679.961538462 986,671.961538462" fill="#6e945e" stroke="#15191b" stroke-width="0.7"/>
+</g>
+<text x="34" y="730" fill="#f0f4f1" font-size="14" font-weight="700">Start: 18 Dec 2025</text>
+<text x="870" y="730" fill="#f0f4f1" font-size="14" font-weight="700">End: 17 Dec 2026</text>
 <text x="34" y="770" fill="#f0f4f1" font-size="13" font-weight="700">Daily count:</text>
 <rect x="122" y="757" width="13" height="13" rx="2" fill="#283033"/>
 <text x="140" y="770" fill="#bcc7c3" font-size="13">0</text>
