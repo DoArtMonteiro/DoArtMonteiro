@@ -1,10 +1,10 @@
 {
-  "data_through": "2026-12-18",
+  "data_through": "2026-12-19",
   "failure_behaviour": "The last valid assets remain available; the refresh workflow reports failures.",
   "manifest": "current/manifest.json",
   "schema_version": 1,
   "source_scope": "github_public_contributions",
   "stale_after_hours": 36,
   "status": "live",
-  "version": "dc3c328af2f59803d86869d2b1019f1755a4c54aba78bf79f57abd725bdf5935"
+  "version": "bc6d7729c19c1b0b5530582d3ef78ddfcf3f089ab7ac61dac0341def878aebf6"
 }
