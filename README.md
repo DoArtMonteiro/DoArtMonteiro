@@ -23,7 +23,7 @@ Repeatable simulation and verification for autonomous missions. The system separ
 
 [![Simplified V&V flow: scenario and true state, simulator, controller and actuator model, then separate verification](assets/diagrams/vv-overview.svg)](assets/diagrams/vv-architecture.svg)
 
-- **Status:** M9 and M9.1 are integrated in main, followed on 3 November 2026 by M11 to M14 (desktop application, experiment engine, Discovery Lab, research). M15 to M18 (mission experience, geospatial view and Mission Control, Experiment Lab with launch ascent, vehicle hangar) and the Cinematic View and ascent verification updates were merged on 11 and 12 November 2026 with CI passing. Merged is not accepted: the lab's own documents still describe owner acceptance of the M15 to M18 work as pending, and the Cinematic View is a prototype whose graphics objective was not met. The M10.0 design is merged; the M10 implementation is an open draft ([PR #15](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/15)) and has not been accepted.
+- **Status:** M9, M9.1 and M11 to M18 are merged in main. [Studio 0.29.0](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/releases/tag/v0.29.0) is a pre-release (25 December 2026): it opens and analyses recorded runs and adds Horizonte, a recreational simulator that produces no evidence. It cannot start or recompute scientific runs, and live sessions are untested in the package. Owner acceptance is still pending. The M10.0 design is merged; the M10 implementation ([PR #15](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/15)) was closed without merge.
 - **Evidence:** The public results report records 780 M9 runs and 1,050 M9.1 runs. The raw campaign outputs are not in public main, so these remain project-reported totals. [M9 CI checks](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/40852112731) passed Linux and Windows.
 - **Explore:** [Full architecture diagram](assets/diagrams/vv-architecture.svg) · [M9 results](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/blob/main/docs/m9-powered-landing.md) · [Reproduction guide](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/blob/main/docs/reproducibility.md) · [M9 integration, PR #12](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/12) · [M10.0 design, PR #13](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/13)
 
@@ -39,13 +39,13 @@ A local assistant runtime with a Rust policy core, typed tools, scoped approvals
 
 ### [WildfireWatch](https://github.com/DoArtMonteiro/wildfire-watch)
 
-A live map for sampled NASA FIRMS thermal observations, with source provenance, hourly ingestion and feed-health reporting.
+A map of sampled NASA FIRMS thermal observations, with source provenance and feed-health reporting.
 
-[![WildfireWatch data flow from NASA FIRMS observations through hourly ingestion and freshness checks to the live map](assets/diagrams/wildfirewatch-overview.svg)](assets/diagrams/wildfirewatch-dataflow.svg)
+[![WildfireWatch data flow from NASA FIRMS observations through ingestion and freshness checks to the map](assets/diagrams/wildfirewatch-overview.svg)](assets/diagrams/wildfirewatch-dataflow.svg)
 
-- **Status:** Live demo, deployed from main.
+- **Status:** Completed project. The satellite feed it used ended in November 2026; the map shows its 4 November 2026 snapshot.
 - **Limit:** A thermal detection is not a confirmed fire. Freshness, derived estimates and unknown operational status remain distinct.
-- **Explore:** [Live map](https://wildfire-watch.duartemonteiro.workers.dev) · [Full data-flow diagram](assets/diagrams/wildfirewatch-dataflow.svg) · [Data and operations](https://github.com/DoArtMonteiro/wildfire-watch/blob/main/README.md)
+- **Explore:** [Map](https://wildfire-watch.duartemonteiro.workers.dev) · [Full data-flow diagram](assets/diagrams/wildfirewatch-dataflow.svg) · [Data and operations](https://github.com/DoArtMonteiro/wildfire-watch/blob/main/README.md)
 
 ### [CallBrief](https://github.com/DoArtMonteiro/callbrief)
 
