@@ -4,9 +4,9 @@
       "closed_milestones": [],
       "default_branch": "master",
       "latest_default_branch_commit": {
-        "committed_at": "2026-09-28T09:04:16Z",
-        "sha": "ead184e81a64b812208dc2088add4dcc96a0b09e",
-        "url": "https://github.com/DoArtMonteiro/atlas-arcade/commit/ead184e81a64b812208dc2088add4dcc96a0b09e"
+        "committed_at": "2026-12-25T11:41:35Z",
+        "sha": "9b879dba6983b92f7153e1e5d358c40dd3e9c661",
+        "url": "https://github.com/DoArtMonteiro/atlas-arcade/commit/9b879dba6983b92f7153e1e5d358c40dd3e9c661"
       },
       "latest_default_branch_workflow_run": null,
       "latest_release": null,
@@ -39,16 +39,16 @@
           "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/2"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T11:41:35Z",
           "created_at": "2026-11-12T09:42:21Z",
           "draft": false,
-          "merged_at": null,
+          "merged_at": "2026-12-25T11:41:35Z",
           "number": 3,
-          "status": "open",
+          "status": "merged",
           "title": "docs: CREDITS.md for hotlinked Wikimedia images and flags",
           "title_markdown": "docs: CREDITS\\.md for hotlinked Wikimedia images and flags",
           "title_xml": "docs: CREDITS.md for hotlinked Wikimedia images and flags",
-          "updated_at": "2026-11-12T09:52:16Z",
+          "updated_at": "2026-12-25T11:41:35Z",
           "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/3"
         }
       ],
@@ -70,17 +70,17 @@
       "closed_milestones": [],
       "default_branch": "main",
       "latest_default_branch_commit": {
-        "committed_at": "2026-11-15T09:05:29Z",
-        "sha": "bec7b3f990291239313360b163ad999c31fb6310",
-        "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/bec7b3f990291239313360b163ad999c31fb6310"
+        "committed_at": "2026-12-25T09:38:13Z",
+        "sha": "245b396aefb0e1187424ae18581c3dca9835b654",
+        "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/245b396aefb0e1187424ae18581c3dca9835b654"
       },
       "latest_default_branch_workflow_run": {
         "conclusion": "success",
-        "created_at": "2026-11-15T09:05:33Z",
-        "head_sha": "bec7b3f990291239313360b163ad999c31fb6310",
+        "created_at": "2026-12-25T09:38:16Z",
+        "head_sha": "245b396aefb0e1187424ae18581c3dca9835b654",
         "name": "verification",
         "status": "completed",
-        "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/43697548459"
+        "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/51764310204"
       },
       "latest_release": null,
       "open_issue_count": 0,
@@ -554,56 +554,69 @@
           "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/36"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T11:05:53Z",
           "created_at": "2026-11-24T01:13:06Z",
           "draft": true,
           "merged_at": null,
           "number": 37,
-          "status": "draft",
+          "status": "closed",
           "title": "fix: M19.1 honest results in Studio (requirements vs safety rules, run identity, model limits)",
           "title_markdown": "fix: M19\\.1 honest results in Studio \\(requirements vs safety rules, run identity, model limits\\)",
           "title_xml": "fix: M19.1 honest results in Studio (requirements vs safety rules, run identity, model limits)",
-          "updated_at": "2026-11-24T01:36:53Z",
+          "updated_at": "2026-12-25T11:05:53Z",
           "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/37"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T11:05:57Z",
           "created_at": "2026-11-25T23:33:00Z",
           "draft": true,
           "merged_at": null,
           "number": 38,
-          "status": "draft",
+          "status": "closed",
           "title": "feat: enforceable run budget for pre-registered campaigns (M19 safeguard)",
           "title_markdown": "feat: enforceable run budget for pre\\-registered campaigns \\(M19 safeguard\\)",
           "title_xml": "feat: enforceable run budget for pre-registered campaigns (M19 safeguard)",
-          "updated_at": "2026-11-25T23:33:00Z",
+          "updated_at": "2026-12-25T11:05:57Z",
           "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/38"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T11:06:01Z",
           "created_at": "2026-11-28T18:26:21Z",
           "draft": true,
           "merged_at": null,
           "number": 39,
-          "status": "draft",
+          "status": "closed",
           "title": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
           "title_markdown": "feat: isolate development builds and UI tests from installed application data \\(M19 safeguard\\)",
           "title_xml": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
-          "updated_at": "2026-12-16T23:37:23Z",
+          "updated_at": "2026-12-25T11:06:01Z",
           "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/39"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T11:06:05Z",
           "created_at": "2026-11-28T20:01:46Z",
           "draft": true,
           "merged_at": null,
           "number": 40,
-          "status": "draft",
+          "status": "closed",
           "title": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
           "title_markdown": "feat: runtime guards for development Studio and Cinematic builds \\(M20 safeguard\\)",
           "title_xml": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
-          "updated_at": "2026-12-16T23:43:50Z",
+          "updated_at": "2026-12-25T11:06:05Z",
           "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/40"
+        },
+        {
+          "closed_at": "2026-12-25T09:38:13Z",
+          "created_at": "2026-12-25T08:41:47Z",
+          "draft": false,
+          "merged_at": "2026-12-25T09:38:13Z",
+          "number": 41,
+          "status": "merged",
+          "title": "feat: V&V Lab Studio 0.29.0 with Horizonte",
+          "title_markdown": "feat: V&V Lab Studio 0\\.29\\.0 with Horizonte",
+          "title_xml": "feat: V&amp;V Lab Studio 0.29.0 with Horizonte",
+          "updated_at": "2026-12-25T09:38:13Z",
+          "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/41"
         }
       ],
       "recent_open_issues": [],
@@ -1043,9 +1056,9 @@
       "closed_milestones": [],
       "default_branch": "main",
       "latest_default_branch_commit": {
-        "committed_at": "2026-10-01T14:16:50Z",
-        "sha": "58c32098173cdd7b4f0d72e27f0d128f40e66efd",
-        "url": "https://github.com/DoArtMonteiro/omniquiz/commit/58c32098173cdd7b4f0d72e27f0d128f40e66efd"
+        "committed_at": "2026-12-25T11:41:45Z",
+        "sha": "16a78bfc121da2a385ca8098d4bae3807b969433",
+        "url": "https://github.com/DoArtMonteiro/omniquiz/commit/16a78bfc121da2a385ca8098d4bae3807b969433"
       },
       "latest_default_branch_workflow_run": null,
       "latest_release": null,
@@ -1130,16 +1143,16 @@
           "url": "https://github.com/DoArtMonteiro/omniquiz/pull/6"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T11:41:46Z",
           "created_at": "2026-11-12T09:31:44Z",
           "draft": false,
-          "merged_at": null,
+          "merged_at": "2026-12-25T11:41:46Z",
           "number": 7,
-          "status": "open",
+          "status": "merged",
           "title": "docs: use the current GitHub handle in README links",
           "title_markdown": "docs: use the current GitHub handle in README links",
           "title_xml": "docs: use the current GitHub handle in README links",
-          "updated_at": "2026-11-12T09:35:53Z",
+          "updated_at": "2026-12-25T11:41:46Z",
           "url": "https://github.com/DoArtMonteiro/omniquiz/pull/7"
         }
       ],
@@ -1331,17 +1344,17 @@
       "closed_milestones": [],
       "default_branch": "main",
       "latest_default_branch_commit": {
-        "committed_at": "2026-10-04T08:44:37Z",
-        "sha": "41e96a9c158ba63fe90078ee862b0f0b0a23c101",
-        "url": "https://github.com/DoArtMonteiro/wildfire-watch/commit/41e96a9c158ba63fe90078ee862b0f0b0a23c101"
+        "committed_at": "2026-12-25T12:01:45Z",
+        "sha": "2fd0ebee7e3510cabfe0558018c7c73253631c38",
+        "url": "https://github.com/DoArtMonteiro/wildfire-watch/commit/2fd0ebee7e3510cabfe0558018c7c73253631c38"
       },
       "latest_default_branch_workflow_run": {
-        "conclusion": "success",
-        "created_at": "2026-10-04T08:44:40Z",
-        "head_sha": "41e96a9c158ba63fe90078ee862b0f0b0a23c101",
+        "conclusion": "failure",
+        "created_at": "2026-12-25T12:01:48Z",
+        "head_sha": "2fd0ebee7e3510cabfe0558018c7c73253631c38",
         "name": "Deploy to Cloudflare Workers",
         "status": "completed",
-        "url": "https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/37189907191"
+        "url": "https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/51781851306"
       },
       "latest_release": null,
       "open_issue_count": 0,
@@ -1451,16 +1464,16 @@
           "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/8"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T12:01:46Z",
           "created_at": "2026-12-15T23:36:46Z",
           "draft": false,
-          "merged_at": null,
+          "merged_at": "2026-12-25T12:01:46Z",
           "number": 9,
-          "status": "open",
-          "title": "docs: describe Wildfire Watch as a completed project",
-          "title_markdown": "docs: describe Wildfire Watch as a completed project",
-          "title_xml": "docs: describe Wildfire Watch as a completed project",
-          "updated_at": "2026-12-15T23:36:47Z",
+          "status": "merged",
+          "title": "docs: describe Wildfire Watch as a completed project and fix its links",
+          "title_markdown": "docs: describe Wildfire Watch as a completed project and fix its links",
+          "title_xml": "docs: describe Wildfire Watch as a completed project and fix its links",
+          "updated_at": "2026-12-25T12:01:46Z",
           "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/9"
         }
       ],
@@ -1472,6 +1485,142 @@
   "schema_version": 1,
   "timeline": [
     {
+      "conclusion": "failure",
+      "kind": "workflow_run",
+      "name": "Deploy to Cloudflare Workers",
+      "occurred_at": "2026-12-25T12:01:48Z",
+      "repository": "DoArtMonteiro/wildfire-watch",
+      "sha": "2fd0ebee7e3510cabfe0558018c7c73253631c38",
+      "status": "completed",
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/51781851306"
+    },
+    {
+      "kind": "pull_request",
+      "number": 9,
+      "occurred_at": "2026-12-25T12:01:46Z",
+      "repository": "DoArtMonteiro/wildfire-watch",
+      "status": "merged",
+      "title": "docs: describe Wildfire Watch as a completed project and fix its links",
+      "title_markdown": "docs: describe Wildfire Watch as a completed project and fix its links",
+      "title_xml": "docs: describe Wildfire Watch as a completed project and fix its links",
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/9"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-25T12:01:45Z",
+      "repository": "DoArtMonteiro/wildfire-watch",
+      "sha": "2fd0ebee7e3510cabfe0558018c7c73253631c38",
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/commit/2fd0ebee7e3510cabfe0558018c7c73253631c38"
+    },
+    {
+      "kind": "pull_request",
+      "number": 7,
+      "occurred_at": "2026-12-25T11:41:46Z",
+      "repository": "DoArtMonteiro/omniquiz",
+      "status": "merged",
+      "title": "docs: use the current GitHub handle in README links",
+      "title_markdown": "docs: use the current GitHub handle in README links",
+      "title_xml": "docs: use the current GitHub handle in README links",
+      "url": "https://github.com/DoArtMonteiro/omniquiz/pull/7"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-25T11:41:45Z",
+      "repository": "DoArtMonteiro/omniquiz",
+      "sha": "16a78bfc121da2a385ca8098d4bae3807b969433",
+      "url": "https://github.com/DoArtMonteiro/omniquiz/commit/16a78bfc121da2a385ca8098d4bae3807b969433"
+    },
+    {
+      "kind": "pull_request",
+      "number": 3,
+      "occurred_at": "2026-12-25T11:41:35Z",
+      "repository": "DoArtMonteiro/atlas-arcade",
+      "status": "merged",
+      "title": "docs: CREDITS.md for hotlinked Wikimedia images and flags",
+      "title_markdown": "docs: CREDITS\\.md for hotlinked Wikimedia images and flags",
+      "title_xml": "docs: CREDITS.md for hotlinked Wikimedia images and flags",
+      "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/3"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-25T11:41:35Z",
+      "repository": "DoArtMonteiro/atlas-arcade",
+      "sha": "9b879dba6983b92f7153e1e5d358c40dd3e9c661",
+      "url": "https://github.com/DoArtMonteiro/atlas-arcade/commit/9b879dba6983b92f7153e1e5d358c40dd3e9c661"
+    },
+    {
+      "kind": "pull_request",
+      "number": 40,
+      "occurred_at": "2026-12-25T11:06:05Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "status": "closed",
+      "title": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
+      "title_markdown": "feat: runtime guards for development Studio and Cinematic builds \\(M20 safeguard\\)",
+      "title_xml": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/40"
+    },
+    {
+      "kind": "pull_request",
+      "number": 39,
+      "occurred_at": "2026-12-25T11:06:01Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "status": "closed",
+      "title": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
+      "title_markdown": "feat: isolate development builds and UI tests from installed application data \\(M19 safeguard\\)",
+      "title_xml": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/39"
+    },
+    {
+      "kind": "pull_request",
+      "number": 38,
+      "occurred_at": "2026-12-25T11:05:57Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "status": "closed",
+      "title": "feat: enforceable run budget for pre-registered campaigns (M19 safeguard)",
+      "title_markdown": "feat: enforceable run budget for pre\\-registered campaigns \\(M19 safeguard\\)",
+      "title_xml": "feat: enforceable run budget for pre-registered campaigns (M19 safeguard)",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/38"
+    },
+    {
+      "kind": "pull_request",
+      "number": 37,
+      "occurred_at": "2026-12-25T11:05:53Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "status": "closed",
+      "title": "fix: M19.1 honest results in Studio (requirements vs safety rules, run identity, model limits)",
+      "title_markdown": "fix: M19\\.1 honest results in Studio \\(requirements vs safety rules, run identity, model limits\\)",
+      "title_xml": "fix: M19.1 honest results in Studio (requirements vs safety rules, run identity, model limits)",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/37"
+    },
+    {
+      "conclusion": "success",
+      "kind": "workflow_run",
+      "name": "verification",
+      "occurred_at": "2026-12-25T09:38:16Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "sha": "245b396aefb0e1187424ae18581c3dca9835b654",
+      "status": "completed",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/51764310204"
+    },
+    {
+      "kind": "pull_request",
+      "number": 41,
+      "occurred_at": "2026-12-25T09:38:13Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "status": "merged",
+      "title": "feat: V&V Lab Studio 0.29.0 with Horizonte",
+      "title_markdown": "feat: V&V Lab Studio 0\\.29\\.0 with Horizonte",
+      "title_xml": "feat: V&amp;V Lab Studio 0.29.0 with Horizonte",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/41"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-25T09:38:13Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "sha": "245b396aefb0e1187424ae18581c3dca9835b654",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/245b396aefb0e1187424ae18581c3dca9835b654"
+    },
+    {
       "kind": "pull_request",
       "number": 15,
       "occurred_at": "2026-12-17T11:01:36Z",
@@ -1481,17 +1630,6 @@
       "title_markdown": "Voice v1: push\\-to\\-talk slice \\(ADR 0025\\), for review",
       "title_xml": "Voice v1: push-to-talk slice (ADR 0025), for review",
       "url": "https://github.com/DoArtMonteiro/jarvis/pull/15"
-    },
-    {
-      "kind": "pull_request",
-      "number": 9,
-      "occurred_at": "2026-12-15T23:36:46Z",
-      "repository": "DoArtMonteiro/wildfire-watch",
-      "status": "open",
-      "title": "docs: describe Wildfire Watch as a completed project",
-      "title_markdown": "docs: describe Wildfire Watch as a completed project",
-      "title_xml": "docs: describe Wildfire Watch as a completed project",
-      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/9"
     },
     {
       "conclusion": "success",
@@ -1551,39 +1689,6 @@
     },
     {
       "kind": "pull_request",
-      "number": 40,
-      "occurred_at": "2026-11-28T20:01:46Z",
-      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
-      "status": "draft",
-      "title": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
-      "title_markdown": "feat: runtime guards for development Studio and Cinematic builds \\(M20 safeguard\\)",
-      "title_xml": "feat: runtime guards for development Studio and Cinematic builds (M20 safeguard)",
-      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/40"
-    },
-    {
-      "kind": "pull_request",
-      "number": 39,
-      "occurred_at": "2026-11-28T18:26:21Z",
-      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
-      "status": "draft",
-      "title": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
-      "title_markdown": "feat: isolate development builds and UI tests from installed application data \\(M19 safeguard\\)",
-      "title_xml": "feat: isolate development builds and UI tests from installed application data (M19 safeguard)",
-      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/39"
-    },
-    {
-      "kind": "pull_request",
-      "number": 38,
-      "occurred_at": "2026-11-25T23:33:00Z",
-      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
-      "status": "draft",
-      "title": "feat: enforceable run budget for pre-registered campaigns (M19 safeguard)",
-      "title_markdown": "feat: enforceable run budget for pre\\-registered campaigns \\(M19 safeguard\\)",
-      "title_xml": "feat: enforceable run budget for pre-registered campaigns (M19 safeguard)",
-      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/38"
-    },
-    {
-      "kind": "pull_request",
       "number": 15,
       "occurred_at": "2026-11-25T22:07:39Z",
       "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
@@ -1592,17 +1697,6 @@
       "title_markdown": "M10: resilient navigation implementation \\(draft, development seeds only\\)",
       "title_xml": "M10: resilient navigation implementation (draft, development seeds only)",
       "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/15"
-    },
-    {
-      "kind": "pull_request",
-      "number": 37,
-      "occurred_at": "2026-11-24T01:13:06Z",
-      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
-      "status": "draft",
-      "title": "fix: M19.1 honest results in Studio (requirements vs safety rules, run identity, model limits)",
-      "title_markdown": "fix: M19\\.1 honest results in Studio \\(requirements vs safety rules, run identity, model limits\\)",
-      "title_xml": "fix: M19.1 honest results in Studio (requirements vs safety rules, run identity, model limits)",
-      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/37"
     },
     {
       "kind": "pull_request",
@@ -1616,16 +1710,6 @@
       "url": "https://github.com/DoArtMonteiro/murdoku/pull/5"
     },
     {
-      "conclusion": "success",
-      "kind": "workflow_run",
-      "name": "verification",
-      "occurred_at": "2026-11-15T09:05:33Z",
-      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
-      "sha": "bec7b3f990291239313360b163ad999c31fb6310",
-      "status": "completed",
-      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/43697548459"
-    },
-    {
       "kind": "pull_request",
       "number": 36,
       "occurred_at": "2026-11-15T09:05:30Z",
@@ -1635,13 +1719,6 @@
       "title_markdown": "docs: README status for M15\\-M18 \\(merged, acceptance pending\\) and current GitHub handle",
       "title_xml": "docs: README status for M15-M18 (merged, acceptance pending) and current GitHub handle",
       "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/36"
-    },
-    {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-11-15T09:05:29Z",
-      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
-      "sha": "bec7b3f990291239313360b163ad999c31fb6310",
-      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/bec7b3f990291239313360b163ad999c31fb6310"
     },
     {
       "kind": "pull_request",
@@ -1664,28 +1741,6 @@
       "title_markdown": "docs: PROVENANCE\\.md placeholder for binary assets \\(origin unknown, owner to fill in\\)",
       "title_xml": "docs: PROVENANCE.md placeholder for binary assets (origin unknown, owner to fill in)",
       "url": "https://github.com/DoArtMonteiro/murdoku/pull/4"
-    },
-    {
-      "kind": "pull_request",
-      "number": 3,
-      "occurred_at": "2026-11-12T09:42:21Z",
-      "repository": "DoArtMonteiro/atlas-arcade",
-      "status": "open",
-      "title": "docs: CREDITS.md for hotlinked Wikimedia images and flags",
-      "title_markdown": "docs: CREDITS\\.md for hotlinked Wikimedia images and flags",
-      "title_xml": "docs: CREDITS.md for hotlinked Wikimedia images and flags",
-      "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/3"
-    },
-    {
-      "kind": "pull_request",
-      "number": 7,
-      "occurred_at": "2026-11-12T09:31:44Z",
-      "repository": "DoArtMonteiro/omniquiz",
-      "status": "open",
-      "title": "docs: use the current GitHub handle in README links",
-      "title_markdown": "docs: use the current GitHub handle in README links",
-      "title_xml": "docs: use the current GitHub handle in README links",
-      "url": "https://github.com/DoArtMonteiro/omniquiz/pull/7"
     },
     {
       "kind": "pull_request",
@@ -2337,16 +2392,6 @@
       "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/6"
     },
     {
-      "conclusion": "success",
-      "kind": "workflow_run",
-      "name": "Deploy to Cloudflare Workers",
-      "occurred_at": "2026-10-04T08:44:40Z",
-      "repository": "DoArtMonteiro/wildfire-watch",
-      "sha": "41e96a9c158ba63fe90078ee862b0f0b0a23c101",
-      "status": "completed",
-      "url": "https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/37189907191"
-    },
-    {
       "kind": "pull_request",
       "number": 5,
       "occurred_at": "2026-10-04T08:44:37Z",
@@ -2356,13 +2401,6 @@
       "title_markdown": "Show a map\\-unavailable notice when WebGL2 is missing",
       "title_xml": "Show a map-unavailable notice when WebGL2 is missing",
       "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/5"
-    },
-    {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-10-04T08:44:37Z",
-      "repository": "DoArtMonteiro/wildfire-watch",
-      "sha": "41e96a9c158ba63fe90078ee862b0f0b0a23c101",
-      "url": "https://github.com/DoArtMonteiro/wildfire-watch/commit/41e96a9c158ba63fe90078ee862b0f0b0a23c101"
     },
     {
       "kind": "pull_request",
@@ -2459,13 +2497,6 @@
       "url": "https://github.com/DoArtMonteiro/omniquiz/pull/6"
     },
     {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-10-01T14:16:50Z",
-      "repository": "DoArtMonteiro/omniquiz",
-      "sha": "58c32098173cdd7b4f0d72e27f0d128f40e66efd",
-      "url": "https://github.com/DoArtMonteiro/omniquiz/commit/58c32098173cdd7b4f0d72e27f0d128f40e66efd"
-    },
-    {
       "kind": "pull_request",
       "number": 5,
       "occurred_at": "2026-09-30T22:46:35Z",
@@ -2482,13 +2513,6 @@
       "repository": "DoArtMonteiro/murdoku",
       "sha": "4c5c5032b5981c8a604242b3bc97fcc13d9ee247",
       "url": "https://github.com/DoArtMonteiro/murdoku/commit/4c5c5032b5981c8a604242b3bc97fcc13d9ee247"
-    },
-    {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-09-28T09:04:16Z",
-      "repository": "DoArtMonteiro/atlas-arcade",
-      "sha": "ead184e81a64b812208dc2088add4dcc96a0b09e",
-      "url": "https://github.com/DoArtMonteiro/atlas-arcade/commit/ead184e81a64b812208dc2088add4dcc96a0b09e"
     },
     {
       "kind": "pull_request",

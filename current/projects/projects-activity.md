@@ -4,21 +4,21 @@ Source: GitHub's public REST API. This summary reports repository facts; it does
 
 ## [DoArtMonteiro/atlas-arcade](https://github.com/DoArtMonteiro/atlas-arcade)
 
-- Latest default-branch commit: [ead184e8](https://github.com/DoArtMonteiro/atlas-arcade/commit/ead184e81a64b812208dc2088add4dcc96a0b09e) on 28 Sep 2026.
+- Latest default-branch commit: [9b879dba](https://github.com/DoArtMonteiro/atlas-arcade/commit/9b879dba6983b92f7153e1e5d358c40dd3e9c661) on 25 Dec 2026.
 - Latest public release: none recorded.
 - Open issues: 1.
-- Pull requests: 2 draft, 1 open, 0 merged, 0 closed without merge.
+- Pull requests: 2 draft, 0 open, 1 merged, 0 closed without merge.
 - Closed milestones: 0.
 - Latest default-branch workflow: no run returned by the public API.
 
 ## [DoArtMonteiro/autonomous-systems-vv-lab](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab)
 
-- Latest default-branch commit: [bec7b3f9](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/bec7b3f990291239313360b163ad999c31fb6310) on 15 Nov 2026.
+- Latest default-branch commit: [245b396a](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/245b396aefb0e1187424ae18581c3dca9835b654) on 25 Dec 2026.
 - Latest public release: none recorded.
 - Open issues: 0.
-- Pull requests: 9 draft, 0 open, 25 merged, 6 closed without merge.
+- Pull requests: 5 draft, 0 open, 26 merged, 10 closed without merge.
 - Closed milestones: 0.
-- Latest default-branch workflow: [verification: success](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/43697548459) on 15 Nov 2026.
+- Latest default-branch workflow: [verification: success](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/51764310204) on 25 Dec 2026.
 
 ## [DoArtMonteiro/callbrief](https://github.com/DoArtMonteiro/callbrief)
 
@@ -49,10 +49,10 @@ Source: GitHub's public REST API. This summary reports repository facts; it does
 
 ## [DoArtMonteiro/omniquiz](https://github.com/DoArtMonteiro/omniquiz)
 
-- Latest default-branch commit: [58c32098](https://github.com/DoArtMonteiro/omniquiz/commit/58c32098173cdd7b4f0d72e27f0d128f40e66efd) on 01 Oct 2026.
+- Latest default-branch commit: [16a78bfc](https://github.com/DoArtMonteiro/omniquiz/commit/16a78bfc121da2a385ca8098d4bae3807b969433) on 25 Dec 2026.
 - Latest public release: none recorded.
 - Open issues: 0.
-- Pull requests: 0 draft, 1 open, 5 merged, 1 closed without merge.
+- Pull requests: 0 draft, 0 open, 6 merged, 1 closed without merge.
 - Closed milestones: 0.
 - Latest default-branch workflow: no run returned by the public API.
 
@@ -67,20 +67,20 @@ Source: GitHub's public REST API. This summary reports repository facts; it does
 
 ## [DoArtMonteiro/wildfire-watch](https://github.com/DoArtMonteiro/wildfire-watch)
 
-- Latest default-branch commit: [41e96a9c](https://github.com/DoArtMonteiro/wildfire-watch/commit/41e96a9c158ba63fe90078ee862b0f0b0a23c101) on 04 Oct 2026.
+- Latest default-branch commit: [2fd0ebee](https://github.com/DoArtMonteiro/wildfire-watch/commit/2fd0ebee7e3510cabfe0558018c7c73253631c38) on 25 Dec 2026.
 - Latest public release: none recorded.
 - Open issues: 0.
-- Pull requests: 3 draft, 2 open, 4 merged, 0 closed without merge.
+- Pull requests: 3 draft, 1 open, 5 merged, 0 closed without merge.
 - Closed milestones: 0.
-- Latest default-branch workflow: [Deploy to Cloudflare Workers: success](https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/37189907191) on 04 Oct 2026.
+- Latest default-branch workflow: [Deploy to Cloudflare Workers: failure](https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/51781851306) on 25 Dec 2026.
 
 ## Recent repository events
 
-- [17 Dec 2026 · DoArtMonteiro/jarvis · pull request #15 · draft · Voice v1: push\-to\-talk slice \(ADR 0025\), for review](https://github.com/DoArtMonteiro/jarvis/pull/15)
-- [15 Dec 2026 · DoArtMonteiro/wildfire-watch · pull request #9 · open · docs: describe Wildfire Watch as a completed project](https://github.com/DoArtMonteiro/wildfire-watch/pull/9)
-- [15 Dec 2026 · DoArtMonteiro/callbrief · workflow · CI · success](https://github.com/DoArtMonteiro/callbrief/actions/runs/49675400556)
-- [15 Dec 2026 · DoArtMonteiro/callbrief · pull request #8 · merged · docs: use the current GitHub handle in README links](https://github.com/DoArtMonteiro/callbrief/pull/8)
-- [15 Dec 2026 · DoArtMonteiro/jarvis · workflow · CI · success](https://github.com/DoArtMonteiro/jarvis/actions/runs/49675389319)
-- [15 Dec 2026 · DoArtMonteiro/callbrief · default-branch commit · 93947e15](https://github.com/DoArtMonteiro/callbrief/commit/93947e15c879bea1a0e81135800b1cf9451103c6)
-- [15 Dec 2026 · DoArtMonteiro/jarvis · pull request #14 · merged · docs: use the current GitHub handle in README links](https://github.com/DoArtMonteiro/jarvis/pull/14)
-- [15 Dec 2026 · DoArtMonteiro/jarvis · default-branch commit · 3d2f5d3b](https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e)
+- [25 Dec 2026 · DoArtMonteiro/wildfire-watch · workflow · Deploy to Cloudflare Workers · failure](https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/51781851306)
+- [25 Dec 2026 · DoArtMonteiro/wildfire-watch · pull request #9 · merged · docs: describe Wildfire Watch as a completed project and fix its links](https://github.com/DoArtMonteiro/wildfire-watch/pull/9)
+- [25 Dec 2026 · DoArtMonteiro/wildfire-watch · default-branch commit · 2fd0ebee](https://github.com/DoArtMonteiro/wildfire-watch/commit/2fd0ebee7e3510cabfe0558018c7c73253631c38)
+- [25 Dec 2026 · DoArtMonteiro/omniquiz · pull request #7 · merged · docs: use the current GitHub handle in README links](https://github.com/DoArtMonteiro/omniquiz/pull/7)
+- [25 Dec 2026 · DoArtMonteiro/omniquiz · default-branch commit · 16a78bfc](https://github.com/DoArtMonteiro/omniquiz/commit/16a78bfc121da2a385ca8098d4bae3807b969433)
+- [25 Dec 2026 · DoArtMonteiro/atlas-arcade · pull request #3 · merged · docs: CREDITS\.md for hotlinked Wikimedia images and flags](https://github.com/DoArtMonteiro/atlas-arcade/pull/3)
+- [25 Dec 2026 · DoArtMonteiro/atlas-arcade · default-branch commit · 9b879dba](https://github.com/DoArtMonteiro/atlas-arcade/commit/9b879dba6983b92f7153e1e5d358c40dd3e9c661)
+- [25 Dec 2026 · DoArtMonteiro/autonomous-systems-vv-lab · pull request #40 · closed · feat: runtime guards for development Studio and Cinematic builds \(M20 safeguard\)](https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/40)
