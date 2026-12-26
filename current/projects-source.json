@@ -4,9 +4,9 @@
       "closed_milestones": [],
       "default_branch": "master",
       "latest_default_branch_commit": {
-        "committed_at": "2026-12-25T11:41:35Z",
-        "sha": "9b879dba6983b92f7153e1e5d358c40dd3e9c661",
-        "url": "https://github.com/DoArtMonteiro/atlas-arcade/commit/9b879dba6983b92f7153e1e5d358c40dd3e9c661"
+        "committed_at": "2026-12-25T12:45:15Z",
+        "sha": "1a82873e1ae0fa364f8ea7ddaa48b40ece1a90f7",
+        "url": "https://github.com/DoArtMonteiro/atlas-arcade/commit/1a82873e1ae0fa364f8ea7ddaa48b40ece1a90f7"
       },
       "latest_default_branch_workflow_run": null,
       "latest_release": null,
@@ -26,16 +26,16 @@
           "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/1"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T12:45:16Z",
           "created_at": "2026-10-30T00:32:07Z",
-          "draft": true,
-          "merged_at": null,
+          "draft": false,
+          "merged_at": "2026-12-25T12:45:16Z",
           "number": 2,
-          "status": "draft",
+          "status": "merged",
           "title": "docs: disclose simulated rankings and score-integrity limits",
           "title_markdown": "docs: disclose simulated rankings and score\\-integrity limits",
           "title_xml": "docs: disclose simulated rankings and score-integrity limits",
-          "updated_at": "2026-10-30T00:57:40Z",
+          "updated_at": "2026-12-25T12:45:16Z",
           "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/2"
         },
         {
@@ -70,17 +70,17 @@
       "closed_milestones": [],
       "default_branch": "main",
       "latest_default_branch_commit": {
-        "committed_at": "2026-12-25T09:38:13Z",
-        "sha": "245b396aefb0e1187424ae18581c3dca9835b654",
-        "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/245b396aefb0e1187424ae18581c3dca9835b654"
+        "committed_at": "2026-12-26T09:26:35Z",
+        "sha": "908028534ef9ec8cdc0321b1049890a7634b4664",
+        "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/908028534ef9ec8cdc0321b1049890a7634b4664"
       },
       "latest_default_branch_workflow_run": {
         "conclusion": "success",
-        "created_at": "2026-12-25T09:38:16Z",
-        "head_sha": "245b396aefb0e1187424ae18581c3dca9835b654",
+        "created_at": "2026-12-26T09:26:39Z",
+        "head_sha": "908028534ef9ec8cdc0321b1049890a7634b4664",
         "name": "verification",
         "status": "completed",
-        "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/51764310204"
+        "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/51928075551"
       },
       "latest_release": null,
       "open_issue_count": 0,
@@ -617,6 +617,19 @@
           "title_xml": "feat: V&amp;V Lab Studio 0.29.0 with Horizonte",
           "updated_at": "2026-12-25T09:38:13Z",
           "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/41"
+        },
+        {
+          "closed_at": "2026-12-26T09:26:35Z",
+          "created_at": "2026-12-26T09:02:02Z",
+          "draft": false,
+          "merged_at": "2026-12-26T09:26:35Z",
+          "number": 42,
+          "status": "merged",
+          "title": "feat: V&V Lab Studio 0.30.0 with 23 vehicles in Horizonte",
+          "title_markdown": "feat: V&V Lab Studio 0\\.30\\.0 with 23 vehicles in Horizonte",
+          "title_xml": "feat: V&amp;V Lab Studio 0.30.0 with 23 vehicles in Horizonte",
+          "updated_at": "2026-12-26T09:26:36Z",
+          "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/42"
         }
       ],
       "recent_open_issues": [],
@@ -755,17 +768,17 @@
       "closed_milestones": [],
       "default_branch": "main",
       "latest_default_branch_commit": {
-        "committed_at": "2026-12-15T23:36:17Z",
-        "sha": "3d2f5d3b6f25f06779a0805969020082fdd1e09e",
-        "url": "https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e"
+        "committed_at": "2026-12-26T00:29:18Z",
+        "sha": "2870218f4d86385bad174edcaeb9fba84f07dcfc",
+        "url": "https://github.com/DoArtMonteiro/jarvis/commit/2870218f4d86385bad174edcaeb9fba84f07dcfc"
       },
       "latest_default_branch_workflow_run": {
         "conclusion": "success",
-        "created_at": "2026-12-15T23:36:21Z",
-        "head_sha": "3d2f5d3b6f25f06779a0805969020082fdd1e09e",
+        "created_at": "2026-12-26T00:29:21Z",
+        "head_sha": "2870218f4d86385bad174edcaeb9fba84f07dcfc",
         "name": "CI",
         "status": "completed",
-        "url": "https://github.com/DoArtMonteiro/jarvis/actions/runs/49675389319"
+        "url": "https://github.com/DoArtMonteiro/jarvis/actions/runs/51870988679"
       },
       "latest_release": null,
       "open_issue_count": 0,
@@ -953,16 +966,16 @@
           "url": "https://github.com/DoArtMonteiro/jarvis/pull/14"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-26T00:29:19Z",
           "created_at": "2026-12-17T11:01:36Z",
-          "draft": true,
-          "merged_at": null,
+          "draft": false,
+          "merged_at": "2026-12-26T00:29:19Z",
           "number": 15,
-          "status": "draft",
-          "title": "Voice v1: push-to-talk slice (ADR 0025), for review",
-          "title_markdown": "Voice v1: push\\-to\\-talk slice \\(ADR 0025\\), for review",
-          "title_xml": "Voice v1: push-to-talk slice (ADR 0025), for review",
-          "updated_at": "2026-12-17T12:18:24Z",
+          "status": "merged",
+          "title": "Push-to-talk voice for Donna, off unless configured (ADR 0025)",
+          "title_markdown": "Push\\-to\\-talk voice for Donna, off unless configured \\(ADR 0025\\)",
+          "title_xml": "Push-to-talk voice for Donna, off unless configured (ADR 0025)",
+          "updated_at": "2026-12-26T00:29:19Z",
           "url": "https://github.com/DoArtMonteiro/jarvis/pull/15"
         }
       ],
@@ -1344,32 +1357,32 @@
       "closed_milestones": [],
       "default_branch": "main",
       "latest_default_branch_commit": {
-        "committed_at": "2026-12-25T12:01:45Z",
-        "sha": "2fd0ebee7e3510cabfe0558018c7c73253631c38",
-        "url": "https://github.com/DoArtMonteiro/wildfire-watch/commit/2fd0ebee7e3510cabfe0558018c7c73253631c38"
+        "committed_at": "2026-12-25T18:20:18Z",
+        "sha": "f667c95015f4ed0f9124969c186faef568a35552",
+        "url": "https://github.com/DoArtMonteiro/wildfire-watch/commit/f667c95015f4ed0f9124969c186faef568a35552"
       },
       "latest_default_branch_workflow_run": {
         "conclusion": "failure",
-        "created_at": "2026-12-25T12:01:48Z",
-        "head_sha": "2fd0ebee7e3510cabfe0558018c7c73253631c38",
+        "created_at": "2026-12-25T18:20:21Z",
+        "head_sha": "f667c95015f4ed0f9124969c186faef568a35552",
         "name": "Deploy to Cloudflare Workers",
         "status": "completed",
-        "url": "https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/51781851306"
+        "url": "https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/51828277404"
       },
       "latest_release": null,
       "open_issue_count": 0,
       "pull_requests": [
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T19:08:34Z",
           "created_at": "2026-08-23T07:35:56Z",
           "draft": true,
           "merged_at": null,
           "number": 1,
-          "status": "draft",
+          "status": "closed",
           "title": "Map v2: organic thermal-density fire field + physical-geography context",
           "title_markdown": "Map v2: organic thermal\\-density fire field \\+ physical\\-geography context",
           "title_xml": "Map v2: organic thermal-density fire field + physical-geography context",
-          "updated_at": "2026-08-23T13:05:23Z",
+          "updated_at": "2026-12-25T19:08:34Z",
           "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/1"
         },
         {
@@ -1438,29 +1451,29 @@
           "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/6"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T12:19:28Z",
           "created_at": "2026-10-30T00:32:11Z",
           "draft": true,
           "merged_at": null,
           "number": 7,
-          "status": "draft",
+          "status": "closed",
           "title": "docs: clarify sampling, provenance and detection limits",
           "title_markdown": "docs: clarify sampling, provenance and detection limits",
           "title_xml": "docs: clarify sampling, provenance and detection limits",
-          "updated_at": "2026-10-30T00:57:44Z",
+          "updated_at": "2026-12-25T12:19:28Z",
           "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/7"
         },
         {
-          "closed_at": null,
+          "closed_at": "2026-12-25T18:20:18Z",
           "created_at": "2026-11-12T09:18:40Z",
           "draft": false,
-          "merged_at": null,
+          "merged_at": "2026-12-25T18:20:18Z",
           "number": 8,
-          "status": "open",
-          "title": "fix(ingest): switch FIRMS feed to VIIRS_NOAA20_NRT (Suomi NPP data ended 2 Nov 2026)",
-          "title_markdown": "fix\\(ingest\\): switch FIRMS feed to VIIRS\\_NOAA20\\_NRT \\(Suomi NPP data ended 2 Nov 2026\\)",
-          "title_xml": "fix(ingest): switch FIRMS feed to VIIRS_NOAA20_NRT (Suomi NPP data ended 2 Nov 2026)",
-          "updated_at": "2026-11-12T09:55:28Z",
+          "status": "merged",
+          "title": "fix(ingest): switch the fire feed to VIIRS NOAA-20",
+          "title_markdown": "fix\\(ingest\\): switch the fire feed to VIIRS NOAA\\-20",
+          "title_xml": "fix(ingest): switch the fire feed to VIIRS NOAA-20",
+          "updated_at": "2026-12-25T18:20:18Z",
           "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/8"
         },
         {
@@ -1485,14 +1498,128 @@
   "schema_version": 1,
   "timeline": [
     {
+      "conclusion": "success",
+      "kind": "workflow_run",
+      "name": "verification",
+      "occurred_at": "2026-12-26T09:26:39Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "sha": "908028534ef9ec8cdc0321b1049890a7634b4664",
+      "status": "completed",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/51928075551"
+    },
+    {
+      "kind": "pull_request",
+      "number": 42,
+      "occurred_at": "2026-12-26T09:26:35Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "status": "merged",
+      "title": "feat: V&V Lab Studio 0.30.0 with 23 vehicles in Horizonte",
+      "title_markdown": "feat: V&V Lab Studio 0\\.30\\.0 with 23 vehicles in Horizonte",
+      "title_xml": "feat: V&amp;V Lab Studio 0.30.0 with 23 vehicles in Horizonte",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/42"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-26T09:26:35Z",
+      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
+      "sha": "908028534ef9ec8cdc0321b1049890a7634b4664",
+      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/908028534ef9ec8cdc0321b1049890a7634b4664"
+    },
+    {
+      "conclusion": "success",
+      "kind": "workflow_run",
+      "name": "CI",
+      "occurred_at": "2026-12-26T00:29:21Z",
+      "repository": "DoArtMonteiro/jarvis",
+      "sha": "2870218f4d86385bad174edcaeb9fba84f07dcfc",
+      "status": "completed",
+      "url": "https://github.com/DoArtMonteiro/jarvis/actions/runs/51870988679"
+    },
+    {
+      "kind": "pull_request",
+      "number": 15,
+      "occurred_at": "2026-12-26T00:29:19Z",
+      "repository": "DoArtMonteiro/jarvis",
+      "status": "merged",
+      "title": "Push-to-talk voice for Donna, off unless configured (ADR 0025)",
+      "title_markdown": "Push\\-to\\-talk voice for Donna, off unless configured \\(ADR 0025\\)",
+      "title_xml": "Push-to-talk voice for Donna, off unless configured (ADR 0025)",
+      "url": "https://github.com/DoArtMonteiro/jarvis/pull/15"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-26T00:29:18Z",
+      "repository": "DoArtMonteiro/jarvis",
+      "sha": "2870218f4d86385bad174edcaeb9fba84f07dcfc",
+      "url": "https://github.com/DoArtMonteiro/jarvis/commit/2870218f4d86385bad174edcaeb9fba84f07dcfc"
+    },
+    {
+      "kind": "pull_request",
+      "number": 1,
+      "occurred_at": "2026-12-25T19:08:34Z",
+      "repository": "DoArtMonteiro/wildfire-watch",
+      "status": "closed",
+      "title": "Map v2: organic thermal-density fire field + physical-geography context",
+      "title_markdown": "Map v2: organic thermal\\-density fire field \\+ physical\\-geography context",
+      "title_xml": "Map v2: organic thermal-density fire field + physical-geography context",
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/1"
+    },
+    {
       "conclusion": "failure",
       "kind": "workflow_run",
       "name": "Deploy to Cloudflare Workers",
-      "occurred_at": "2026-12-25T12:01:48Z",
+      "occurred_at": "2026-12-25T18:20:21Z",
       "repository": "DoArtMonteiro/wildfire-watch",
-      "sha": "2fd0ebee7e3510cabfe0558018c7c73253631c38",
+      "sha": "f667c95015f4ed0f9124969c186faef568a35552",
       "status": "completed",
-      "url": "https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/51781851306"
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/actions/runs/51828277404"
+    },
+    {
+      "kind": "pull_request",
+      "number": 8,
+      "occurred_at": "2026-12-25T18:20:18Z",
+      "repository": "DoArtMonteiro/wildfire-watch",
+      "status": "merged",
+      "title": "fix(ingest): switch the fire feed to VIIRS NOAA-20",
+      "title_markdown": "fix\\(ingest\\): switch the fire feed to VIIRS NOAA\\-20",
+      "title_xml": "fix(ingest): switch the fire feed to VIIRS NOAA-20",
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/8"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-25T18:20:18Z",
+      "repository": "DoArtMonteiro/wildfire-watch",
+      "sha": "f667c95015f4ed0f9124969c186faef568a35552",
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/commit/f667c95015f4ed0f9124969c186faef568a35552"
+    },
+    {
+      "kind": "pull_request",
+      "number": 2,
+      "occurred_at": "2026-12-25T12:45:16Z",
+      "repository": "DoArtMonteiro/atlas-arcade",
+      "status": "merged",
+      "title": "docs: disclose simulated rankings and score-integrity limits",
+      "title_markdown": "docs: disclose simulated rankings and score\\-integrity limits",
+      "title_xml": "docs: disclose simulated rankings and score-integrity limits",
+      "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/2"
+    },
+    {
+      "kind": "default_branch_commit",
+      "occurred_at": "2026-12-25T12:45:15Z",
+      "repository": "DoArtMonteiro/atlas-arcade",
+      "sha": "1a82873e1ae0fa364f8ea7ddaa48b40ece1a90f7",
+      "url": "https://github.com/DoArtMonteiro/atlas-arcade/commit/1a82873e1ae0fa364f8ea7ddaa48b40ece1a90f7"
+    },
+    {
+      "kind": "pull_request",
+      "number": 7,
+      "occurred_at": "2026-12-25T12:19:28Z",
+      "repository": "DoArtMonteiro/wildfire-watch",
+      "status": "closed",
+      "title": "docs: clarify sampling, provenance and detection limits",
+      "title_markdown": "docs: clarify sampling, provenance and detection limits",
+      "title_xml": "docs: clarify sampling, provenance and detection limits",
+      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/7"
     },
     {
       "kind": "pull_request",
@@ -1504,13 +1631,6 @@
       "title_markdown": "docs: describe Wildfire Watch as a completed project and fix its links",
       "title_xml": "docs: describe Wildfire Watch as a completed project and fix its links",
       "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/9"
-    },
-    {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-12-25T12:01:45Z",
-      "repository": "DoArtMonteiro/wildfire-watch",
-      "sha": "2fd0ebee7e3510cabfe0558018c7c73253631c38",
-      "url": "https://github.com/DoArtMonteiro/wildfire-watch/commit/2fd0ebee7e3510cabfe0558018c7c73253631c38"
     },
     {
       "kind": "pull_request",
@@ -1540,13 +1660,6 @@
       "title_markdown": "docs: CREDITS\\.md for hotlinked Wikimedia images and flags",
       "title_xml": "docs: CREDITS.md for hotlinked Wikimedia images and flags",
       "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/3"
-    },
-    {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-12-25T11:41:35Z",
-      "repository": "DoArtMonteiro/atlas-arcade",
-      "sha": "9b879dba6983b92f7153e1e5d358c40dd3e9c661",
-      "url": "https://github.com/DoArtMonteiro/atlas-arcade/commit/9b879dba6983b92f7153e1e5d358c40dd3e9c661"
     },
     {
       "kind": "pull_request",
@@ -1593,16 +1706,6 @@
       "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/37"
     },
     {
-      "conclusion": "success",
-      "kind": "workflow_run",
-      "name": "verification",
-      "occurred_at": "2026-12-25T09:38:16Z",
-      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
-      "sha": "245b396aefb0e1187424ae18581c3dca9835b654",
-      "status": "completed",
-      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/actions/runs/51764310204"
-    },
-    {
       "kind": "pull_request",
       "number": 41,
       "occurred_at": "2026-12-25T09:38:13Z",
@@ -1612,24 +1715,6 @@
       "title_markdown": "feat: V&V Lab Studio 0\\.29\\.0 with Horizonte",
       "title_xml": "feat: V&amp;V Lab Studio 0.29.0 with Horizonte",
       "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/41"
-    },
-    {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-12-25T09:38:13Z",
-      "repository": "DoArtMonteiro/autonomous-systems-vv-lab",
-      "sha": "245b396aefb0e1187424ae18581c3dca9835b654",
-      "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/commit/245b396aefb0e1187424ae18581c3dca9835b654"
-    },
-    {
-      "kind": "pull_request",
-      "number": 15,
-      "occurred_at": "2026-12-17T11:01:36Z",
-      "repository": "DoArtMonteiro/jarvis",
-      "status": "draft",
-      "title": "Voice v1: push-to-talk slice (ADR 0025), for review",
-      "title_markdown": "Voice v1: push\\-to\\-talk slice \\(ADR 0025\\), for review",
-      "title_xml": "Voice v1: push-to-talk slice (ADR 0025), for review",
-      "url": "https://github.com/DoArtMonteiro/jarvis/pull/15"
     },
     {
       "conclusion": "success",
@@ -1653,16 +1738,6 @@
       "url": "https://github.com/DoArtMonteiro/callbrief/pull/8"
     },
     {
-      "conclusion": "success",
-      "kind": "workflow_run",
-      "name": "CI",
-      "occurred_at": "2026-12-15T23:36:21Z",
-      "repository": "DoArtMonteiro/jarvis",
-      "sha": "3d2f5d3b6f25f06779a0805969020082fdd1e09e",
-      "status": "completed",
-      "url": "https://github.com/DoArtMonteiro/jarvis/actions/runs/49675389319"
-    },
-    {
       "kind": "default_branch_commit",
       "occurred_at": "2026-12-15T23:36:21Z",
       "repository": "DoArtMonteiro/callbrief",
@@ -1679,13 +1754,6 @@
       "title_markdown": "docs: use the current GitHub handle in README links",
       "title_xml": "docs: use the current GitHub handle in README links",
       "url": "https://github.com/DoArtMonteiro/jarvis/pull/14"
-    },
-    {
-      "kind": "default_branch_commit",
-      "occurred_at": "2026-12-15T23:36:17Z",
-      "repository": "DoArtMonteiro/jarvis",
-      "sha": "3d2f5d3b6f25f06779a0805969020082fdd1e09e",
-      "url": "https://github.com/DoArtMonteiro/jarvis/commit/3d2f5d3b6f25f06779a0805969020082fdd1e09e"
     },
     {
       "kind": "pull_request",
@@ -1752,17 +1820,6 @@
       "title_markdown": "docs: use the current GitHub handle in README links",
       "title_xml": "docs: use the current GitHub handle in README links",
       "url": "https://github.com/DoArtMonteiro/murdoku/pull/3"
-    },
-    {
-      "kind": "pull_request",
-      "number": 8,
-      "occurred_at": "2026-11-12T09:18:40Z",
-      "repository": "DoArtMonteiro/wildfire-watch",
-      "status": "open",
-      "title": "fix(ingest): switch FIRMS feed to VIIRS_NOAA20_NRT (Suomi NPP data ended 2 Nov 2026)",
-      "title_markdown": "fix\\(ingest\\): switch FIRMS feed to VIIRS\\_NOAA20\\_NRT \\(Suomi NPP data ended 2 Nov 2026\\)",
-      "title_xml": "fix(ingest): switch FIRMS feed to VIIRS_NOAA20_NRT (Suomi NPP data ended 2 Nov 2026)",
-      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/8"
     },
     {
       "kind": "pull_request",
@@ -2016,28 +2073,6 @@
       "title_markdown": "docs: clarify simulation evidence and milestone status",
       "title_xml": "docs: clarify simulation evidence and milestone status",
       "url": "https://github.com/DoArtMonteiro/autonomous-systems-vv-lab/pull/14"
-    },
-    {
-      "kind": "pull_request",
-      "number": 7,
-      "occurred_at": "2026-10-30T00:32:11Z",
-      "repository": "DoArtMonteiro/wildfire-watch",
-      "status": "draft",
-      "title": "docs: clarify sampling, provenance and detection limits",
-      "title_markdown": "docs: clarify sampling, provenance and detection limits",
-      "title_xml": "docs: clarify sampling, provenance and detection limits",
-      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/7"
-    },
-    {
-      "kind": "pull_request",
-      "number": 2,
-      "occurred_at": "2026-10-30T00:32:07Z",
-      "repository": "DoArtMonteiro/atlas-arcade",
-      "status": "draft",
-      "title": "docs: disclose simulated rankings and score-integrity limits",
-      "title_markdown": "docs: disclose simulated rankings and score\\-integrity limits",
-      "title_xml": "docs: disclose simulated rankings and score-integrity limits",
-      "url": "https://github.com/DoArtMonteiro/atlas-arcade/pull/2"
     },
     {
       "kind": "pull_request",
@@ -2678,17 +2713,6 @@
       "title_markdown": "feat: add anonymous session and today API",
       "title_xml": "feat: add anonymous session and today API",
       "url": "https://github.com/DoArtMonteiro/roundcraft/pull/1"
-    },
-    {
-      "kind": "pull_request",
-      "number": 1,
-      "occurred_at": "2026-08-23T07:35:56Z",
-      "repository": "DoArtMonteiro/wildfire-watch",
-      "status": "draft",
-      "title": "Map v2: organic thermal-density fire field + physical-geography context",
-      "title_markdown": "Map v2: organic thermal\\-density fire field \\+ physical\\-geography context",
-      "title_xml": "Map v2: organic thermal-density fire field + physical-geography context",
-      "url": "https://github.com/DoArtMonteiro/wildfire-watch/pull/1"
     }
   ]
 }

@@ -6,18 +6,18 @@
 <text x="12" y="51" fill="#52616b" font-family="Arial,sans-serif" font-size="11">Selected repositories · public GitHub data</text>
 <rect x="12" y="68" width="336" height="132" rx="10" fill="#fffdf8" stroke="#c9c4b8"/>
 <text x="24" y="89" fill="#1c2630" font-family="Arial,sans-serif" font-size="14" font-weight="700">atlas-arcade</text>
-<text x="24" y="110" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 9b879dba · 25 Dec 2026</text>
+<text x="24" y="110" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 1a82873e · 25 Dec 2026</text>
 <text x="24" y="131" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Release · none recorded</text>
 <text x="24" y="152" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">Open issues · 1 · Closed milestones · 0</text>
-<text x="24" y="173" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">PRs · 2 draft / 0 open / 1 merged / 0 closed</text>
+<text x="24" y="173" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">PRs · 1 draft / 0 open / 2 merged / 0 closed</text>
 <text x="24" y="194" fill="#245f63" font-family="Arial,sans-serif" font-size="12">Latest workflow · none recorded</text>
 <rect x="12" y="210" width="336" height="132" rx="10" fill="#fffdf8" stroke="#c9c4b8"/>
 <text x="24" y="231" fill="#1c2630" font-family="Arial,sans-serif" font-size="14" font-weight="700">autonomous-systems-vv-lab</text>
-<text x="24" y="252" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 245b396a · 25 Dec 2026</text>
+<text x="24" y="252" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 90802853 · 26 Dec 2026</text>
 <text x="24" y="273" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Release · none recorded</text>
 <text x="24" y="294" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">Open issues · 0 · Closed milestones · 0</text>
-<text x="24" y="315" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">PRs · 5 draft / 0 open / 26 merged / 10 closed</text>
-<text x="24" y="336" fill="#245f63" font-family="Arial,sans-serif" font-size="12">Latest workflow · success · 25 Dec 2026</text>
+<text x="24" y="315" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">PRs · 5 draft / 0 open / 27 merged / 10 closed</text>
+<text x="24" y="336" fill="#245f63" font-family="Arial,sans-serif" font-size="12">Latest workflow · success · 26 Dec 2026</text>
 <rect x="12" y="352" width="336" height="132" rx="10" fill="#fffdf8" stroke="#c9c4b8"/>
 <text x="24" y="373" fill="#1c2630" font-family="Arial,sans-serif" font-size="14" font-weight="700">callbrief</text>
 <text x="24" y="394" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 93947e15 · 15 Dec 2026</text>
@@ -27,11 +27,11 @@
 <text x="24" y="478" fill="#245f63" font-family="Arial,sans-serif" font-size="12">Latest workflow · success · 15 Dec 2026</text>
 <rect x="12" y="494" width="336" height="132" rx="10" fill="#fffdf8" stroke="#c9c4b8"/>
 <text x="24" y="515" fill="#1c2630" font-family="Arial,sans-serif" font-size="14" font-weight="700">jarvis</text>
-<text x="24" y="536" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 3d2f5d3b · 15 Dec 2026</text>
+<text x="24" y="536" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 2870218f · 26 Dec 2026</text>
 <text x="24" y="557" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Release · none recorded</text>
 <text x="24" y="578" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">Open issues · 0 · Closed milestones · 0</text>
-<text x="24" y="599" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">PRs · 1 draft / 0 open / 14 merged / 0 closed</text>
-<text x="24" y="620" fill="#245f63" font-family="Arial,sans-serif" font-size="12">Latest workflow · success · 15 Dec 2026</text>
+<text x="24" y="599" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">PRs · 0 draft / 0 open / 15 merged / 0 closed</text>
+<text x="24" y="620" fill="#245f63" font-family="Arial,sans-serif" font-size="12">Latest workflow · success · 26 Dec 2026</text>
 <rect x="12" y="636" width="336" height="132" rx="10" fill="#fffdf8" stroke="#c9c4b8"/>
 <text x="24" y="657" fill="#1c2630" font-family="Arial,sans-serif" font-size="14" font-weight="700">murdoku</text>
 <text x="24" y="678" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 4c5c5032 · 28 Sep 2026</text>
@@ -55,9 +55,9 @@
 <text x="24" y="1046" fill="#245f63" font-family="Arial,sans-serif" font-size="12">Latest workflow · success · 01 Oct 2026</text>
 <rect x="12" y="1062" width="336" height="132" rx="10" fill="#fffdf8" stroke="#c9c4b8"/>
 <text x="24" y="1083" fill="#1c2630" font-family="Arial,sans-serif" font-size="14" font-weight="700">wildfire-watch</text>
-<text x="24" y="1104" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · 2fd0ebee · 25 Dec 2026</text>
+<text x="24" y="1104" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Commit · f667c950 · 25 Dec 2026</text>
 <text x="24" y="1125" fill="#52616b" font-family="Arial,sans-serif" font-size="12">Release · none recorded</text>
 <text x="24" y="1146" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">Open issues · 0 · Closed milestones · 0</text>
-<text x="24" y="1167" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">PRs · 3 draft / 1 open / 5 merged / 0 closed</text>
+<text x="24" y="1167" fill="#1c2630" font-family="Arial,sans-serif" font-size="12">PRs · 1 draft / 0 open / 6 merged / 2 closed</text>
 <text x="24" y="1188" fill="#245f63" font-family="Arial,sans-serif" font-size="12">Latest workflow · failure · 25 Dec 2026</text>
 </svg>
