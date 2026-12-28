@@ -24,13 +24,13 @@
     },
     "github_public_contributions": {
       "animation": {
-        "alt_text": "Isometric daily contribution calendar from 2025-12-27 to 2026-12-26: 1582 contributions across 93 active days and 365 dated days, including zero-count days.",
+        "alt_text": "Isometric daily contribution calendar from 2025-12-29 to 2026-12-28: 1582 contributions across 93 active days and 365 dated days, including zero-count days.",
         "files": [
           "github-calendar/live/calendar-light-animated.gif",
           "github-calendar/live/calendar-dark-animated.gif"
         ],
         "format": "finite GIF, eight frames, no infinite-loop extension",
-        "source_sha256": "c71de43d2fa3ede2200267281883e440a9b7c16cbd2c4c9f87baa77d50008c6e",
+        "source_sha256": "f303efd09fa4a790d5937b67d38584ecbca5ee205ed3280e6383cd4b99224108",
         "static_fallbacks": [
           "github-calendar/live/calendar-light.svg",
           "github-calendar/live/calendar-dark.svg"
@@ -38,11 +38,11 @@
       },
       "authentication": "Job-scoped GitHub Actions GITHUB_TOKEN with contents:read; no read:user scope or personal access token.",
       "cadence": "daily scheduled GitHub Actions refresh",
-      "data_through": "2026-12-26",
+      "data_through": "2026-12-28",
       "metric": "Daily contribution counts as returned by GitHub for the approved public profile.",
       "scope": "Public contribution calendar; the query requests no private or restricted-contribution fields and the workflow token has no read:user permission.",
       "source": "GitHub GraphQL User.contributionsCollection.contributionCalendar",
-      "source_sha256": "c71de43d2fa3ede2200267281883e440a9b7c16cbd2c4c9f87baa77d50008c6e"
+      "source_sha256": "f303efd09fa4a790d5937b67d38584ecbca5ee205ed3280e6383cd4b99224108"
     },
     "product_screenshots": {
       "cadence": "Refresh only after a material product change and review",
@@ -66,13 +66,13 @@
     },
     "public_commits": {
       "animation": {
-        "alt_text": "Isometric daily commit calendar from 2025-12-27 to 2026-12-26: 220 commits across 37 active days and 365 dated days, including zero-count days.",
+        "alt_text": "Isometric daily commit calendar from 2025-12-29 to 2026-12-28: 220 commits across 37 active days and 365 dated days, including zero-count days.",
         "files": [
           "calendar/live/calendar-light-animated.gif",
           "calendar/live/calendar-dark-animated.gif"
         ],
         "format": "finite GIF, eight frames, no infinite-loop extension",
-        "source_sha256": "8b54bd87f6429590af84e3e5fb54ead68c9b935a839ce92c006a4183ce6d4dd7",
+        "source_sha256": "f28072b21be850a52410f2e793fa46fd9fa8f2749ca32d19ee376591b6ed74a1",
         "static_fallbacks": [
           "calendar/live/calendar-light.svg",
           "calendar/live/calendar-dark.svg"
@@ -80,7 +80,7 @@
       },
       "authentication": "Read-only GitHub Actions GITHUB_TOKEN with contents:read, sent only to api.github.com for the reviewed owner/repository allowlist; no read:user scope or personal access token.",
       "cadence": "daily scheduled GitHub Actions refresh",
-      "data_through": "2026-12-26",
+      "data_through": "2026-12-28",
       "metric": "Distinct commit objects linked to the profile in selected public default branches, bucketed by author timestamp in UTC.",
       "repositories": [
         "DoArtMonteiro/atlas-arcade",
@@ -94,7 +94,7 @@
       ],
       "scope": "selected_public_repo_commits",
       "source": "GitHub REST List commits endpoint",
-      "source_sha256": "8b54bd87f6429590af84e3e5fb54ead68c9b935a839ce92c006a4183ce6d4dd7"
+      "source_sha256": "f28072b21be850a52410f2e793fa46fd9fa8f2749ca32d19ee376591b6ed74a1"
     }
   }
 }
