@@ -1,5 +1,5 @@
 {
-  "bundle": "versions/sha256-3c961e0674d4fdd3b238f8f38100134f11273fcdda3e27225ba27f006eaa80ec",
+  "bundle": "versions/sha256-8c22794017ee78941262527663618b6633b0b0a185cc203f2680521303d27bf6",
   "files": [
     "calendar-light.svg",
     "calendar-dark.svg",
@@ -8,6 +8,6 @@
     "calendar-normalized.csv",
     "calendar-manifest.json"
   ],
-  "manifest": "versions/sha256-3c961e0674d4fdd3b238f8f38100134f11273fcdda3e27225ba27f006eaa80ec/calendar-manifest.json",
-  "source_sha256": "bfca8f1c4d4331640aa6ae07ac9f8f938281054243b1961233577bb4b274281b"
+  "manifest": "versions/sha256-8c22794017ee78941262527663618b6633b0b0a185cc203f2680521303d27bf6/calendar-manifest.json",
+  "source_sha256": "c6dbbcb87650ad755da047eadf3686dd7f73e915e2f22d8ef0165691514992f4"
 }

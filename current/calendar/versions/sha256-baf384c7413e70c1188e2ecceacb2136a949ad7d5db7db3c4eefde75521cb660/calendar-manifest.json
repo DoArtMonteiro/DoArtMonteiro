@@ -1,10 +1,10 @@
 {
   "artifact_sha256": {
-    "calendar-accessible.svg": "8cd25e7ff62de54f899f6c0b568f8512dbdd423056900f91ef0caa597d8119b4",
-    "calendar-dark.svg": "d0685a8e9b6e20dd9138d08321ecdf68b7841ae60afc24deebff0c2d9bf6a728",
-    "calendar-isometric.svg": "62192a8ba2111140abfe0e5ee9dacc007f2a352e279a090335bd7a71f6648f8d",
-    "calendar-light.svg": "06090690fe51e91ccba866681b90dfe136501b1bdf33ee2dc787f329325422a4",
-    "calendar-normalized.csv": "f159362f03e15cd29185c9f55d52770e5fc1c6fe7bfef13641cd3a9491094151"
+    "calendar-accessible.svg": "808a23a773c790e8c956077744f7f30210163159118d618f2b2cf66c4d1d94f7",
+    "calendar-dark.svg": "3a73c79c8ef376093ff77ed33fbab30921d6d70a84f36a45ef8729b9ed20c4d2",
+    "calendar-isometric.svg": "8433b5b9bcba94e5d9e99514b97d3ee9f2fbd09501c27faf2b874e426f05d4ed",
+    "calendar-light.svg": "073e8fdde56413d37e2614699eb8b159ec53d429bdbb830ef2a5ad9a89fb211d",
+    "calendar-normalized.csv": "8fd19067fae62575021465c1d3fe884086cd7da7d2c31914b70b29a54fe1e242"
   },
   "commit_activity": {
     "active_days": 37,
@@ -65,8 +65,8 @@
   ],
   "observed_interval": {
     "dated_days": 365,
-    "end": "2027-01-01",
-    "start": "2026-01-02"
+    "end": "2027-01-02",
+    "start": "2026-01-03"
   },
   "quality_caveat": "Aggregate counts do not measure work quality or intensity.",
   "renderer": "living-portfolio-calendar",
@@ -74,7 +74,7 @@
   "source_file": "contributions.csv",
   "source_scope": "selected_public_repo_commits",
   "source_scope_description": "Distinct commits linked to DoArtMonteiro on selected public repositories' default branches; dated by author timestamp in UTC. This is a subset of GitHub activity, not the full profile graph.",
-  "source_sha256": "f159362f03e15cd29185c9f55d52770e5fc1c6fe7bfef13641cd3a9491094151",
-  "source_snapshot_date": "2027-01-01",
+  "source_sha256": "8fd19067fae62575021465c1d3fe884086cd7da7d2c31914b70b29a54fe1e242",
+  "source_snapshot_date": "2027-01-02",
   "source_snapshot_date_basis": "Latest dated row in the validated CSV."
 }
